@@ -16,5 +16,10 @@
     "typescript": "^6.0.3",
     "vite": "^8.4.0",
     "wrangler": "^4.169.0"
+  },
+  "allowScripts": {
+    "workerd@1.20261123.1": true,
+    "workerd@1.20261127.1": true,
+    "esbuild@0.28.2": true
   }
 }
