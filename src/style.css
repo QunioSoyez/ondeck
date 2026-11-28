@@ -60,12 +60,35 @@ button { font: inherit; color: inherit; }
 .panel { width: 100%; max-width: var(--max); margin: 0 auto; padding: 8px 16px 32px; flex: 1; }
 .empty { color: var(--muted); text-align: center; padding: 48px 0; }
 
-.sport { margin-top: 22px; }
-.sport > h2 {
-  margin: 0 0 10px; font-size: 0.85rem; letter-spacing: 0.14em; text-transform: uppercase;
+.sport { margin-top: 22px; scroll-margin-top: calc(var(--header-h, 160px) + 8px); }
+.sport > h2 { margin: 0 0 10px; }
+.sport-toggle {
+  width: 100%; background: none; border: 0; padding: 4px 0; cursor: pointer; text-align: left;
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--muted); display: flex; align-items: center; gap: 10px;
 }
-.sport > h2::before { content: ""; width: 4px; height: 1.1em; background: var(--red); border-radius: 2px; }
+.sport-toggle:hover { color: var(--text); }
+.sport-toggle::before { content: ""; width: 4px; height: 1.1em; background: var(--red); border-radius: 2px; }
+.sport-toggle .n { color: var(--dim); font-weight: 600; letter-spacing: 0.04em; }
+.sport-toggle .chev { margin-left: auto; transition: transform 0.15s; font-size: 0.9rem; }
+.sport.collapsed .chev { transform: rotate(-90deg); }
+.sport.collapsed .league { display: none; }
+.sport.collapsed > h2 { margin-bottom: 0; }
+
+/* jump-to-sport pills */
+.jump {
+  max-width: var(--max); margin: 0 auto; padding: 8px 16px 10px;
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+}
+.jump::-webkit-scrollbar { display: none; }
+.jump:empty { display: none; }
+.pill {
+  flex: none; background: var(--surface-2); border: 1px solid var(--line); border-radius: 999px;
+  padding: 5px 12px; font-size: 0.8rem; font-weight: 600; color: var(--text); cursor: pointer;
+}
+.pill:hover { border-color: var(--navy-2); background: var(--navy); }
+.pill .n { color: var(--muted); margin-left: 4px; font-weight: 500; }
+.pill.collapsed { color: var(--muted); }
 
 .league {
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);

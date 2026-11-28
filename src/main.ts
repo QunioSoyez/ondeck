@@ -14,12 +14,42 @@ const EMPTY_TEXT: Record<Tab, string> = {
 const panel = document.querySelector<HTMLElement>("#panel")!;
 const updatedEl = document.querySelector<HTMLElement>("#updated")!;
 const noticeEl = document.querySelector<HTMLElement>("#notice")!;
+const jumpEl = document.querySelector<HTMLElement>("#jump")!;
+const headerEl = document.querySelector<HTMLElement>(".top")!;
 const tabButtons = [...document.querySelectorAll<HTMLButtonElement>(".tab")];
 document.querySelector<HTMLElement>("#tz")!.textContent =
   Intl.DateTimeFormat().resolvedOptions().timeZone;
 
 let data: EventsResponse | null = null;
 let current: Tab = tabFromHash();
+
+// ---------- collapsed sports (remembered in this browser) ----------
+
+const COLLAPSED_KEY = "ondeck.collapsed";
+
+function loadCollapsed(): Set<string> {
+  try {
+    const raw = localStorage.getItem(COLLAPSED_KEY);
+    const arr: unknown = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? arr.filter((x): x is string => typeof x === "string") : []);
+  } catch {
+    return new Set();
+  }
+}
+
+const collapsed = loadCollapsed();
+
+function saveCollapsed(): void {
+  try {
+    localStorage.setItem(COLLAPSED_KEY, JSON.stringify([...collapsed]));
+  } catch {
+    /* storage unavailable (private mode etc.): just don't remember */
+  }
+}
+
+function sportId(sport: string): string {
+  return "sport-" + sport.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+}
 
 // ---------- helpers ----------
 
@@ -115,6 +145,15 @@ function render(): void {
       : Date.parse(a.start) - Date.parse(b.start)),
   );
 
+  // Games per sport, in display order (list is already sorted by sport).
+  const perSport = new Map<string, number>();
+  for (const e of list) perSport.set(e.sport, (perSport.get(e.sport) ?? 0) + 1);
+
+  jumpEl.innerHTML = [...perSport]
+    .map(([sp, n]) =>
+      `<button class="pill ${collapsed.has(sp) ? "collapsed" : ""}" data-jump="${esc(sp)}">${esc(sp)}<span class="n">${n}</span></button>`)
+    .join("");
+
   if (list.length === 0) {
     panel.innerHTML = `<p class="empty">${EMPTY_TEXT[current]}</p>`;
     return;
@@ -129,7 +168,12 @@ function render(): void {
       if (sport) html += `</section>`;
       sport = e.sport;
       league = "";
-      html += `<section class="sport"><h2>${esc(sport)}</h2>`;
+      const isCollapsed = collapsed.has(sport);
+      html +=
+        `<section class="sport ${isCollapsed ? "collapsed" : ""}" id="${sportId(sport)}">` +
+        `<h2><button class="sport-toggle" data-sport="${esc(sport)}" aria-expanded="${!isCollapsed}">` +
+        `${esc(sport)} <span class="n">${perSport.get(sport)}</span><span class="chev" aria-hidden="true">&#9662;</span>` +
+        `</button></h2>`;
     }
     if (e.league !== league) {
       if (league) html += `</section>`;
@@ -186,6 +230,34 @@ window.addEventListener("hashchange", () => {
   current = tabFromHash();
   render();
 });
+
+// Collapse / expand a sport by clicking its heading.
+panel.addEventListener("click", (ev) => {
+  const btn = (ev.target as HTMLElement).closest<HTMLButtonElement>(".sport-toggle");
+  if (!btn?.dataset.sport) return;
+  const sp = btn.dataset.sport;
+  if (collapsed.has(sp)) collapsed.delete(sp);
+  else collapsed.add(sp);
+  saveCollapsed();
+  render();
+});
+
+// Jump to a sport: expand it if collapsed, then scroll to it.
+jumpEl.addEventListener("click", (ev) => {
+  const pill = (ev.target as HTMLElement).closest<HTMLButtonElement>(".pill");
+  if (!pill?.dataset.jump) return;
+  const sp = pill.dataset.jump;
+  if (collapsed.delete(sp)) {
+    saveCollapsed();
+    render();
+  }
+  document.getElementById(sportId(sp))?.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+// Keep scroll targets clear of the sticky header (its height changes on phones).
+new ResizeObserver(() => {
+  document.documentElement.style.setProperty("--header-h", `${headerEl.offsetHeight}px`);
+}).observe(headerEl);
 
 // Refresh every minute; also right away when the tab comes back into view.
 setInterval(load, REFRESH_MS);
