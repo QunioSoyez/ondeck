@@ -1,0 +1,9 @@
+{
+  // Editor entry point only. The browser code and the Worker run in
+  // different environments, so each has its own config.
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.worker.json" }
+  ]
+}
