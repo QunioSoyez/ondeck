@@ -47,3 +47,11 @@ export interface EventsResponse {
   stale: string[];   // leagues served from last-good data because ESPN failed
   failed: string[];  // leagues with no data at all
 }
+
+// What the GitHub Actions collector stores in KV (key "snapshot") and the Worker reads back.
+// Each league keeps the time it was last fetched successfully, so a league that failed on the
+// latest run can be carried over from an earlier run and shown as "older data".
+export interface Snapshot {
+  savedAt: string; // when the collector last ran
+  leagues: Record<string, { savedAt: string; events: SportEvent[] }>;
+}
