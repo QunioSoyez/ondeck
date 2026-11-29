@@ -1,8 +1,12 @@
 // Which leagues OnDeck shows, in display order, and how to fetch each from ESPN.
 import type { EventKind } from "../shared/types";
 
-// Rolling window: Before = started in the last N hours, Later = starts in the next N hours.
+// Rolling window: Last 24 = finished in the last N hours, Next 24 = starts in the next N hours.
 export const WINDOW_HOURS = 24;
+
+// ESPN gives no end time for team games, so a finished game is treated as ending this many
+// hours after it started. Lets Last 24 include games that started up to N + buffer hours ago.
+export const FINISHED_BUFFER_HOURS = 4;
 
 // Sport display order.
 export const SPORT_ORDER = [

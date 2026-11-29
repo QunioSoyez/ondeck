@@ -1,4 +1,4 @@
-// Which tab a game belongs in. Shared by the dashboard (/guide/) and the landing page (/).
+// Which tab a game belongs in (labels: Now / Next 24 / Last 24; ids stay now / later / before). Shared by the dashboard (/guide/) and the landing page (/).
 import type { SportEvent } from "../shared/types";
 
 export type Tab = "now" | "later" | "before";

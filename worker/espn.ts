@@ -2,7 +2,7 @@
 // ESPN's API is unofficial/undocumented, so everything ESPN-specific lives in this file.
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { Flag, Network, Side, SportEvent, Status } from "../shared/types";
-import { SPORT_ORDER, LEAGUES, type League } from "./leagues";
+import { SPORT_ORDER, LEAGUES, FINISHED_BUFFER_HOURS, type League } from "./leagues";
 
 const BASE = "https://site.api.espn.com/apis/site/v2/sports";
 const FETCH_TIMEOUT_MS = 8000;
@@ -22,7 +22,8 @@ function etDate(ms: number): string {
 function urlsFor(lg: League, now: number, windowHours: number): string[] {
   const base = `${BASE}/${lg.path}/scoreboard`;
   const extra = lg.query ? `&${lg.query}` : "";
-  const from = etDate(now - windowHours * HOUR);
+  // Look back the extra buffer so games that started > N hours ago but finished within N are fetched.
+  const from = etDate(now - (windowHours + FINISHED_BUFFER_HOURS) * HOUR);
   const to = etDate(now + windowHours * HOUR);
 
   if (lg.fetchMode === "current") return [`${base}${lg.query ? `?${lg.query}` : ""}`];
@@ -274,12 +275,17 @@ export async function fetchLeague(lg: League, now: number, windowHours: number):
   return out;
 }
 
-/** Rolling window: live always; otherwise started within the last N hours or starting within the next N. */
+/**
+ * Rolling window: live always; finished games that (roughly) ended within the last N hours;
+ * everything else starting within the last/next N hours.
+ */
 export function inWindow(ev: SportEvent, now: number, windowHours: number): boolean {
   if (ev.status === "in") return true;
   const from = now - windowHours * HOUR;
   const to = now + windowHours * HOUR;
   const start = Date.parse(ev.start);
   if (ev.end) return start <= to && Date.parse(ev.end) >= from; // multi-day (golf)
+  // Finished: estimated end (start + buffer) must be within the last N hours.
+  if (ev.status === "post") return start + FINISHED_BUFFER_HOURS * HOUR >= from && start <= to;
   return start >= from && start <= to;
 }

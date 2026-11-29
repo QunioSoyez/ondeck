@@ -1,11 +1,11 @@
-// OnDeck page: fetches /api/events, splits into Now / Later / Before tabs,
+// OnDeck page: fetches /api/events, splits into Now / Next 24 / Last 24 tabs,
 // groups by Sport > League, and refreshes every minute.
 import type { EventsResponse, Side, SportEvent } from "../shared/types";
 import { bucket, countByTab, TABS, type Tab } from "./buckets";
 
 const REFRESH_MS = 60_000;
 const EMPTY_TEXT: Record<Tab, string> = {
-  now: "Nothing live right now. Check Later for what's coming up.",
+  now: "Nothing live right now. Check Next 24 for what's coming up.",
   later: "Nothing else scheduled in the next 24 hours.",
   before: "No finished games in the last 24 hours.",
 };

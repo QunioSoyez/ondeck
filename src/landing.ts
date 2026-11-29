@@ -1,4 +1,4 @@
-// Landing page: big logo + Now / Later / Before buttons with live counts.
+// Landing page: big logo + Now / Next 24 / Last 24 buttons with live counts.
 import type { EventsResponse } from "../shared/types";
 import { countByTab, TABS, type Tab } from "./buckets";
 
