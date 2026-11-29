@@ -1,0 +1,5 @@
+# Copy to .dev.vars (gitignored) for local dev.
+# LIVE_FETCH=1 makes `npm run dev` fetch ESPN live instead of reading the collector's
+# KV snapshot (local KV is empty). Never set this in production: live fetching needs
+# more CPU than the Workers Free plan allows.
+LIVE_FETCH=1

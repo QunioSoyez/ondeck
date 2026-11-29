@@ -10,7 +10,8 @@
     "run_worker_first": ["/api/*"]
   },
 
-  // Last-good copy of each league's data, used when ESPN fails for that league.
+  // Holds the "snapshot" key written by the GitHub Actions collector (collector/collect.ts).
+  // (The old "last-good" key from before the collector is no longer used.)
   "kv_namespaces": [
     {
       "binding": "LAST_GOOD",

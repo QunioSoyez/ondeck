@@ -1,64 +1,69 @@
 // OnDeck Worker: serves /api/* (the page itself is served by Cloudflare static assets).
-import type { EventsResponse, SportEvent } from "../shared/types";
+//
+// Production: /api/events reads the snapshot that the GitHub Actions collector
+// (collector/collect.ts) uploads to KV every 15 min. No ESPN fetching or parsing here,
+// which keeps each request well under the Workers Free plan's 10 ms CPU limit.
+//
+// Local dev: set LIVE_FETCH=1 in .dev.vars (gitignored, see .dev.vars.example) to fetch
+// ESPN live instead, so `npm run dev` works without a snapshot in local KV.
+import type { EventsResponse, Snapshot, SportEvent } from "../shared/types";
 import { LEAGUES, WINDOW_HOURS } from "./leagues";
 import { fetchLeague, inWindow } from "./espn";
 
-const CACHE_SECONDS = 60;          // how long one ESPN pull is reused
-const LAST_GOOD_KEY = "last-good"; // single KV key holding every league's last good data
-const LAST_GOOD_SAVE_MINUTES = 15; // how often that key is rewritten (keeps KV writes low)
+const CACHE_SECONDS = 60;          // how long one response is reused (memory + edge cache)
+const SNAPSHOT_KEY = "snapshot";   // must match collector/collect.ts
+const SNAPSHOT_STALE_MINUTES = 60; // older than this = collector has stopped; flag every league
 
-interface LastGood {
-  savedAt: string;
-  leagues: Record<string, SportEvent[]>;
-}
+type WorkerEnv = Env & { LIVE_FETCH?: string };
 
 // Per-isolate memory cache. Helps on workers.dev, where the Cache API does nothing.
 let memo: { at: number; body: string } | null = null;
 
-async function buildEvents(env: Env, ctx: ExecutionContext): Promise<EventsResponse> {
-  const now = Date.now();
-  const [results, lastGood] = await Promise.all([
-    Promise.allSettled(LEAGUES.map((lg) => fetchLeague(lg, now, WINDOW_HOURS))),
-    env.LAST_GOOD.get<LastGood>(LAST_GOOD_KEY, "json").catch(() => null),
-  ]);
-
-  const fresh: Record<string, SportEvent[]> = {};
-  const used: SportEvent[] = [];
-  const stale: string[] = [];
-  const failed: string[] = [];
-
-  results.forEach((r, i) => {
-    const lg = LEAGUES[i];
-    if (r.status === "fulfilled") {
-      fresh[lg.key] = r.value;
-      used.push(...r.value);
-    } else {
-      console.error(`league ${lg.key} failed:`, String(r.reason));
-      const prev = lastGood?.leagues?.[lg.key];
-      if (prev) {
-        used.push(...prev);
-        stale.push(lg.name);
-      } else {
-        failed.push(lg.name);
-      }
-    }
-  });
-
-  // Refresh the last-good copy every LAST_GOOD_SAVE_MINUTES, keeping old data for failed leagues.
-  const age = lastGood ? now - Date.parse(lastGood.savedAt) : Infinity;
-  if (age > LAST_GOOD_SAVE_MINUTES * 60_000 && Object.keys(fresh).length > 0) {
-    const next: LastGood = {
-      savedAt: new Date(now).toISOString(),
-      leagues: { ...(lastGood?.leagues ?? {}), ...fresh },
-    };
-    ctx.waitUntil(env.LAST_GOOD.put(LAST_GOOD_KEY, JSON.stringify(next)));
-  }
-
+function finish(now: number, generatedAt: string, used: SportEvent[], stale: string[], failed: string[]): EventsResponse {
   const events = used
     .filter((e) => inWindow(e, now, WINDOW_HOURS))
     .sort((a, b) => Date.parse(a.start) - Date.parse(b.start));
+  return { generatedAt, windowHours: WINDOW_HOURS, events, stale, failed };
+}
 
-  return { generatedAt: new Date(now).toISOString(), windowHours: WINDOW_HOURS, events, stale, failed };
+// Production path: read the collector's snapshot from KV.
+async function fromSnapshot(env: WorkerEnv): Promise<EventsResponse> {
+  const now = Date.now();
+  const snap = await env.LAST_GOOD.get<Snapshot>(SNAPSHOT_KEY, "json").catch(() => null);
+  const collectorDown = !snap || now - Date.parse(snap.savedAt) > SNAPSHOT_STALE_MINUTES * 60_000;
+
+  const used: SportEvent[] = [];
+  const stale: string[] = [];
+  const failed: string[] = [];
+  for (const lg of LEAGUES) {
+    const entry = snap?.leagues?.[lg.key];
+    if (!entry) {
+      failed.push(lg.name);
+      continue;
+    }
+    used.push(...entry.events);
+    // Carried over from an earlier run (ESPN failed for it), or the whole snapshot is old.
+    if (collectorDown || entry.savedAt !== snap!.savedAt) stale.push(lg.name);
+  }
+  if (!snap) console.error(`KV key "${SNAPSHOT_KEY}" missing: has the collector run?`);
+
+  return finish(now, snap?.savedAt ?? new Date(now).toISOString(), used, stale, failed);
+}
+
+// Local dev path: fetch ESPN live (needs more CPU than the Free plan allows; dev only).
+async function live(): Promise<EventsResponse> {
+  const now = Date.now();
+  const results = await Promise.allSettled(LEAGUES.map((lg) => fetchLeague(lg, now, WINDOW_HOURS)));
+  const used: SportEvent[] = [];
+  const failed: string[] = [];
+  results.forEach((r, i) => {
+    if (r.status === "fulfilled") used.push(...r.value);
+    else {
+      console.error(`league ${LEAGUES[i].key} failed:`, String(r.reason));
+      failed.push(LEAGUES[i].name);
+    }
+  });
+  return finish(now, new Date(now).toISOString(), used, [], failed);
 }
 
 function jsonResponse(body: string): Response {
@@ -70,7 +75,7 @@ function jsonResponse(body: string): Response {
   });
 }
 
-async function handleEvents(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+async function handleEvents(request: Request, env: WorkerEnv, ctx: ExecutionContext): Promise<Response> {
   if (memo && Date.now() - memo.at < CACHE_SECONDS * 1000) return jsonResponse(memo.body);
 
   const cache = caches.default;
@@ -78,7 +83,8 @@ async function handleEvents(request: Request, env: Env, ctx: ExecutionContext): 
   const hit = await cache.match(key);
   if (hit) return hit;
 
-  const body = JSON.stringify(await buildEvents(env, ctx));
+  const data = env.LIVE_FETCH === "1" ? await live() : await fromSnapshot(env);
+  const body = JSON.stringify(data);
   memo = { at: Date.now(), body };
   const res = jsonResponse(body);
   ctx.waitUntil(cache.put(key, res.clone()));
