@@ -154,3 +154,36 @@ button { font: inherit; color: inherit; }
   .nets { grid-column: 2; justify-content: flex-start; max-width: none; margin-top: 4px; }
   .tab { font-size: 0.95rem; padding: 10px 4px 8px; }
 }
+
+/* ---------- landing page (/) ---------- */
+.landing .hero {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 18px; padding: 32px 16px; text-align: center;
+}
+.hero-logo { width: min(320px, 70vw); height: auto; }
+.tagline { margin: 0; color: var(--muted); font-size: 1.1rem; }
+.hero-tabs { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.hero-tab {
+  min-width: 120px; padding: 14px 20px; border-radius: var(--radius);
+  background: var(--surface-2); border: 1px solid var(--line);
+  color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.05rem;
+}
+.hero-tab:hover { background: var(--navy); border-color: var(--navy-2); }
+.hero-tab .count {
+  display: inline-block; min-width: 1.6em; padding: 1px 6px; margin-left: 4px;
+  border-radius: 999px; background: var(--navy-2); color: var(--screen);
+  font-size: 0.8rem; font-weight: 600;
+}
+.hero-tab .count:empty { display: none; }
+.hero-tab .count.live { background: var(--red); color: #fff; }
+
+/* ---------- links + about page ---------- */
+.foot a, .back { color: var(--muted); }
+.foot a:hover, .back:hover { color: var(--text); }
+.back { font-size: 0.85rem; text-decoration: none; }
+.prose { max-width: 720px; line-height: 1.6; }
+.prose h1 { font-size: 1.6rem; margin: 20px 0 8px; }
+.prose h2 { font-size: 1.05rem; margin: 28px 0 6px; color: var(--screen); }
+.prose p, .prose li { color: var(--text); }
+.prose ul { padding-left: 1.2em; }
+.prose li { margin-bottom: 6px; }

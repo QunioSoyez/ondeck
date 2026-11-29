@@ -1,9 +1,8 @@
 // OnDeck page: fetches /api/events, splits into Now / Later / Before tabs,
 // groups by Sport > League, and refreshes every minute.
 import type { EventsResponse, Side, SportEvent } from "../shared/types";
+import { bucket, countByTab, TABS, type Tab } from "./buckets";
 
-type Tab = "now" | "later" | "before";
-const TABS: Tab[] = ["now", "later", "before"];
 const REFRESH_MS = 60_000;
 const EMPTY_TEXT: Record<Tab, string> = {
   now: "Nothing live right now. Check Later for what's coming up.",
@@ -60,12 +59,6 @@ function esc(s: string): string {
 function tabFromHash(): Tab {
   const h = location.hash.slice(1) as Tab;
   return TABS.includes(h) ? h : "now";
-}
-
-function bucket(e: SportEvent): Tab {
-  if (e.status === "in") return "now";
-  if (e.status === "post") return "before";
-  return "later";
 }
 
 const timeFmt = new Intl.DateTimeFormat(undefined, { hour: "numeric", minute: "2-digit" });
@@ -127,8 +120,7 @@ function render(): void {
   tabButtons.forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === current)));
   if (!data) return;
 
-  const counts: Record<Tab, number> = { now: 0, later: 0, before: 0 };
-  for (const e of data.events) counts[bucket(e)]++;
+  const counts = countByTab(data.events);
   for (const b of tabButtons) {
     const t = b.dataset.tab as Tab;
     const c = b.querySelector<HTMLElement>(".count")!;

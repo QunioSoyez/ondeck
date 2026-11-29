@@ -7,34 +7,20 @@
     <meta name="color-scheme" content="dark" />
     <meta name="description" content="What's on right now: today's games and where to watch them, by sport." />
     <title>OnDeck — What's on right now</title>
-    <link rel="icon" href="./images/favicon.ico" />
-    <link rel="stylesheet" href="./src/style.css" />
+    <link rel="icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
-  <body>
-    <header class="top">
-      <div class="top-inner">
-        <a class="brand" href="./" aria-label="OnDeck home">
-          <img src="./images/OnDeck-Logo.svg" alt="OnDeck" width="132" height="76" />
-        </a>
-        <div class="updated" id="updated" aria-live="polite"></div>
-      </div>
-      <nav class="tabs" role="tablist" aria-label="When">
-        <button role="tab" class="tab" data-tab="now" id="tab-now" aria-controls="panel">Now <span class="count"></span></button>
-        <button role="tab" class="tab" data-tab="later" id="tab-later" aria-controls="panel">Later <span class="count"></span></button>
-        <button role="tab" class="tab" data-tab="before" id="tab-before" aria-controls="panel">Before <span class="count"></span></button>
+  <body class="landing">
+    <main class="hero">
+      <img class="hero-logo" src="/images/OnDeck-Logo.svg" alt="OnDeck" width="320" height="184" />
+      <p class="tagline">Today's games and where to watch them.</p>
+      <nav class="hero-tabs" aria-label="Open the guide">
+        <a class="hero-tab" href="/guide/#now" data-tab="now">Now <span class="count"></span></a>
+        <a class="hero-tab" href="/guide/#later" data-tab="later">Later <span class="count"></span></a>
+        <a class="hero-tab" href="/guide/#before" data-tab="before">Before <span class="count"></span></a>
       </nav>
-      <nav class="jump" id="jump" aria-label="Jump to sport"></nav>
-    </header>
-
-    <main id="panel" role="tabpanel" class="panel">
-      <p class="empty">Loading games…</p>
     </main>
 
-    <footer class="foot">
-      <p id="notice" class="notice" hidden></p>
-      <p>Times shown in your time zone (<span id="tz"></span>). Schedule data from ESPN. No live scores, by design.</p>
-    </footer>
-
-    <script type="module" src="./src/main.ts"></script>
+    <script type="module" src="/src/landing.ts"></script>
   </body>
 </html>
