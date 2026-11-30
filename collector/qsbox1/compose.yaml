@@ -1,0 +1,27 @@
+# OnDeck collector on QSBOX1: fetches ESPN every 15 min and uploads ONE snapshot to Workers KV.
+# Replaces the old GitHub Actions schedule. Outbound only: no ports published.
+#
+# Layout on QSBOX1 (only .env is outside git):
+#   ~/docker/ondeck-collector/compose.yaml   2-line wrapper that includes this file
+#   ~/docker/ondeck-collector/.env           secrets, chmod 600 (template: env.example)
+#   ~/docker/ondeck-collector/ondeck/        git clone of https://github.com/QunioSoyez/ondeck
+#
+# Relative paths below are relative to THIS file (collector/qsbox1/).
+services:
+  ondeck-collector:
+    image: node:24 # full image: includes git + curl (needed by run.sh)
+    container_name: ondeck-collector
+    restart: unless-stopped
+    init: true # clean stop on `docker compose down`
+    user: "1000:1000" # qsuser on the host = node user in the image; owns the clone, so git pull works
+    working_dir: /repo
+    command: ["bash", "/repo/collector/qsbox1/run.sh"]
+    volumes:
+      - ../..:/repo # the repo clone (read-write: run.sh does git pull)
+    env_file:
+      - ../../../.env # ~/docker/ondeck-collector/.env
+    environment:
+      # Production LAST_GOOD namespace (already public in wrangler.jsonc).
+      KV_NAMESPACE_ID: 35bef86c388049ad94f3ca8fba5f6ee5
+    extra_hosts:
+      - host.docker.internal:host-gateway # lets NTFY_URL reach ntfy on this host
