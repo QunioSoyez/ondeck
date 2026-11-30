@@ -23,5 +23,6 @@ services:
     environment:
       # Production LAST_GOOD namespace (already public in wrangler.jsonc).
       KV_NAMESPACE_ID: 35bef86c388049ad94f3ca8fba5f6ee5
+      NPM_CONFIG_UPDATE_NOTIFIER: "false" # no "new npm version" notices in the logs
     extra_hosts:
       - host.docker.internal:host-gateway # lets NTFY_URL reach ntfy on this host

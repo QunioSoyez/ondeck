@@ -1,9 +1,9 @@
-// OnDeck collector: runs on a schedule in GitHub Actions (outside Cloudflare).
+// OnDeck collector: runs every 15 min on QSBOX1 (homelab, outside Cloudflare) via collector/qsbox1/.
 // Fetches every league from ESPN (same code as the Worker), merges with the previous snapshot
 // so a failing league keeps its last good data, and uploads ONE JSON value to Workers KV.
 // The Worker then just reads that value, which keeps it under the Free plan's 10 ms CPU limit.
 //
-// Env vars (GitHub Actions secrets):
+// Env vars (~/docker/ondeck-collector/.env on QSBOX1; KV_NAMESPACE_ID is set in compose.yaml):
 //   CF_API_TOKEN     Cloudflare API token with "Workers KV Storage: Edit" only
 //   CF_ACCOUNT_ID    Cloudflare account ID
 //   KV_NAMESPACE_ID  the LAST_GOOD namespace id (production id from wrangler.jsonc)
@@ -85,14 +85,12 @@ async function main(): Promise<void> {
     } else {
       lines.push(`FAILED  ${lg.name}: ${String(r.reason)}`);
     }
-    // Shows as a yellow annotation on the run in GitHub.
-    console.log(`::warning::${lg.name} failed: ${String(r.reason)}`);
   });
 
   console.log(lines.join("\n"));
 
-  // Every league failed (ESPN down/blocked): keep the existing KV value and fail the run,
-  // so GitHub emails a failure notice.
+  // Every league failed (ESPN down/blocked): keep the existing KV value and exit non-zero,
+  // so run.sh counts it as a failed run (ntfy alert after 2 in a row).
   if (okCount === 0) throw new Error("All leagues failed; snapshot not updated.");
 
   if (dryRun) {

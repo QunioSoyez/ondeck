@@ -1,6 +1,6 @@
 // OnDeck Worker: serves /api/* (the page itself is served by Cloudflare static assets).
 //
-// Production: /api/events reads the snapshot that the GitHub Actions collector
+// Production: /api/events reads the snapshot that the QSBOX1 homelab collector
 // (collector/collect.ts) uploads to KV every 15 min. No ESPN fetching or parsing here,
 // which keeps each request well under the Workers Free plan's 10 ms CPU limit.
 //
