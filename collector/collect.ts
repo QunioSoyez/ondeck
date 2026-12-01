@@ -3,6 +3,10 @@
 // so a failing league keeps its last good data, and uploads ONE JSON value to Workers KV.
 // The Worker then just reads that value, which keeps it under the Free plan's 10 ms CPU limit.
 //
+// Standings: after the events snapshot is uploaded, if the KV key "standings" is missing or
+// older than ~3 h, it also fetches ESPN standings (worker/standings.ts) and uploads that key.
+// A standings problem is logged but never fails the run or blocks the events snapshot.
+//
 // Env vars (~/docker/ondeck-collector/.env on QSBOX1; KV_NAMESPACE_ID is set in compose.yaml):
 //   CF_API_TOKEN     Cloudflare API token with "Workers KV Storage: Edit" only
 //   CF_ACCOUNT_ID    Cloudflare account ID
@@ -10,14 +14,23 @@
 // With none of them set, it runs as a dry run: fetches and prints a summary, uploads nothing.
 //
 // Run: npx tsx collector/collect.ts
-import type { Snapshot } from "../shared/types";
+import type { Snapshot, StandingsSnapshot } from "../shared/types";
 import { LEAGUES, WINDOW_HOURS } from "../worker/leagues";
 import { fetchLeague, inWindow } from "../worker/espn";
+import { STANDINGS, fetchStandings } from "../worker/standings";
 
 // Minimal Node globals (the type-check config has no Node types).
 declare const process: { env: Record<string, string | undefined>; exitCode?: number };
 
 export const SNAPSHOT_KEY = "snapshot";
+export const STANDINGS_KEY = "standings";
+
+// Refresh standings when the stored copy is older than this. A bit under 3 h, so the
+// 15-minute loop lands on roughly every 3 h instead of drifting to 3 h 15 min.
+const STANDINGS_REFRESH_MINUTES = 170;
+
+// Keep a league's old standings this long if ESPN fails for it.
+const STANDINGS_MAX_CARRY_HOURS = 24;
 
 // Keep a little more than the window, since the Worker re-filters on every request and the
 // next collector run may be late.
@@ -31,25 +44,73 @@ const account = process.env.CF_ACCOUNT_ID;
 const namespace = process.env.KV_NAMESPACE_ID;
 const dryRun = !token && !account && !namespace;
 
-function kvUrl(): string {
-  return `https://api.cloudflare.com/client/v4/accounts/${account}/storage/kv/namespaces/${namespace}/values/${SNAPSHOT_KEY}`;
+function kvUrl(key: string): string {
+  return `https://api.cloudflare.com/client/v4/accounts/${account}/storage/kv/namespaces/${namespace}/values/${key}`;
 }
 
-async function readPrevious(): Promise<Snapshot | null> {
+async function readKv<T>(key: string): Promise<T | null> {
   if (dryRun) return null;
-  const res = await fetch(kvUrl(), { headers: { authorization: `Bearer ${token}` } });
+  const res = await fetch(kvUrl(key), { headers: { authorization: `Bearer ${token}` } });
   if (res.status === 404) return null; // first run
-  if (!res.ok) throw new Error(`KV read failed: HTTP ${res.status} ${await res.text()}`);
-  return (await res.json()) as Snapshot;
+  if (!res.ok) throw new Error(`KV read of "${key}" failed: HTTP ${res.status} ${await res.text()}`);
+  return (await res.json()) as T;
 }
 
-async function writeSnapshot(snap: Snapshot): Promise<void> {
-  const res = await fetch(kvUrl(), {
+async function writeKv(key: string, value: unknown): Promise<void> {
+  const res = await fetch(kvUrl(key), {
     method: "PUT",
     headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
-    body: JSON.stringify(snap),
+    body: JSON.stringify(value),
   });
-  if (!res.ok) throw new Error(`KV write failed: HTTP ${res.status} ${await res.text()}`);
+  if (!res.ok) throw new Error(`KV write of "${key}" failed: HTTP ${res.status} ${await res.text()}`);
+}
+
+// Standings: refresh about every 3 h. Lines use the same "ok / STALE / FAILED  Name:" format
+// as events, so run.sh's per-league ntfy alerts cover them too (e.g. "NFL standings").
+async function updateStandings(now: number): Promise<void> {
+  const previous = await readKv<StandingsSnapshot>(STANDINGS_KEY);
+  if (previous && now - Date.parse(previous.savedAt) < STANDINGS_REFRESH_MINUTES * 60_000) {
+    console.log(`Standings fresh (from ${previous.savedAt}); not refreshed this run.`);
+    return;
+  }
+
+  const savedAt = new Date(now).toISOString();
+  const results = await Promise.allSettled(STANDINGS.map((cfg) => fetchStandings(cfg, savedAt)));
+  const snap: StandingsSnapshot = { savedAt, leagues: {} };
+  const lines: string[] = [];
+  let okCount = 0;
+
+  results.forEach((r, i) => {
+    const key = STANDINGS[i].key;
+    const label = `${LEAGUES.find((l) => l.key === key)?.name ?? key} standings`;
+    if (r.status === "fulfilled") {
+      snap.leagues[key] = r.value;
+      okCount++;
+      lines.push(`ok      ${label}: ${r.value.groups.length} groups`);
+      return;
+    }
+    const prev = previous?.leagues?.[key];
+    const age = prev ? now - Date.parse(prev.savedAt) : Infinity;
+    if (prev && age < STANDINGS_MAX_CARRY_HOURS * 3_600_000) {
+      snap.leagues[key] = prev;
+      lines.push(`STALE   ${label}: kept data from ${prev.savedAt} (${String(r.reason)})`);
+    } else {
+      lines.push(`FAILED  ${label}: ${String(r.reason)}`);
+    }
+  });
+
+  console.log(lines.join("\n"));
+
+  if (okCount === 0) {
+    console.log("Standings: every league failed; kept the existing KV value.");
+    return;
+  }
+  if (dryRun) {
+    console.log(`Dry run: ${okCount}/${STANDINGS.length} standings OK, ${JSON.stringify(snap).length} bytes. Nothing uploaded.`);
+    return;
+  }
+  await writeKv(STANDINGS_KEY, snap);
+  console.log(`Uploaded standings (${okCount}/${STANDINGS.length} leagues fresh) at ${savedAt}.`);
 }
 
 async function main(): Promise<void> {
@@ -61,7 +122,7 @@ async function main(): Promise<void> {
   const savedAt = new Date(now).toISOString();
   const [results, previous] = await Promise.all([
     Promise.allSettled(LEAGUES.map((lg) => fetchLeague(lg, now, WINDOW_HOURS))),
-    readPrevious(),
+    readKv<Snapshot>(SNAPSHOT_KEY),
   ]);
 
   const snap: Snapshot = { savedAt, leagues: {} };
@@ -95,10 +156,17 @@ async function main(): Promise<void> {
 
   if (dryRun) {
     console.log(`Dry run: ${okCount}/${LEAGUES.length} leagues OK, ${JSON.stringify(snap).length} bytes. Nothing uploaded.`);
-    return;
+  } else {
+    await writeKv(SNAPSHOT_KEY, snap);
+    console.log(`Uploaded snapshot (${okCount}/${LEAGUES.length} leagues fresh) at ${savedAt}.`);
   }
-  await writeSnapshot(snap);
-  console.log(`Uploaded snapshot (${okCount}/${LEAGUES.length} leagues fresh) at ${savedAt}.`);
+
+  // Never let standings fail the run: the events snapshot above is what matters most.
+  try {
+    await updateStandings(now);
+  } catch (err) {
+    console.log(`Standings update failed: ${err instanceof Error ? err.message : String(err)}`);
+  }
 }
 
 main().catch((err) => {

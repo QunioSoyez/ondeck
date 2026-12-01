@@ -1,0 +1,1730 @@
+{
+ "name": "National Football League",
+ "abbreviation": "NFL",
+ "children": [
+  {
+   "name": "American Football Conference",
+   "abbreviation": "AFC",
+   "children": [
+    {
+     "name": "AFC East",
+     "abbreviation": "EAST",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Buffalo Bills",
+         "shortDisplayName": "Bills",
+         "abbreviation": "BUF"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".909",
+          "value": 0.90909094
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-1",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New England Patriots",
+         "shortDisplayName": "Patriots",
+         "abbreviation": "NE"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".545",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "6-5",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New York Jets",
+         "shortDisplayName": "Jets",
+         "abbreviation": "NYJ"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "6.5",
+          "value": 6.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".333",
+          "value": 0.33333334
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-8",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Miami Dolphins",
+         "shortDisplayName": "Dolphins",
+         "abbreviation": "MIA"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".091",
+          "value": 0.09090909
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "1-10",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "AFC North",
+     "abbreviation": "NORTH",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Cincinnati Bengals",
+         "shortDisplayName": "Bengals",
+         "abbreviation": "CIN"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Pittsburgh Steelers",
+         "shortDisplayName": "Steelers",
+         "abbreviation": "PIT"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".636",
+          "value": 0.6363636
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-4",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Cleveland Browns",
+         "shortDisplayName": "Browns",
+         "abbreviation": "CLE"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".545",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "6-5",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Baltimore Ravens",
+         "shortDisplayName": "Ravens",
+         "abbreviation": "BAL"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "4.5",
+          "value": 4.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".333",
+          "value": 0.33333334
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-8",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "AFC South",
+     "abbreviation": "SOUTH",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Jacksonville Jaguars",
+         "shortDisplayName": "Jaguars",
+         "abbreviation": "JAX"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Houston Texans",
+         "shortDisplayName": "Texans",
+         "abbreviation": "HOU"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".455",
+          "value": 0.45454547
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-6",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Indianapolis Colts",
+         "shortDisplayName": "Colts",
+         "abbreviation": "IND"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5.5",
+          "value": 5.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".250",
+          "value": 0.25
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-9",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Tennessee Titans",
+         "shortDisplayName": "Titans",
+         "abbreviation": "TEN"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".091",
+          "value": 0.09090909
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "1-10",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "AFC West",
+     "abbreviation": "WEST",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Denver Broncos",
+         "shortDisplayName": "Broncos",
+         "abbreviation": "DEN"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Kansas City Chiefs",
+         "shortDisplayName": "Chiefs",
+         "abbreviation": "KC"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Las Vegas Raiders",
+         "shortDisplayName": "Raiders",
+         "abbreviation": "LV"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3.5",
+          "value": 3.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".417",
+          "value": 0.41666666
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-7",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Los Angeles Chargers",
+         "shortDisplayName": "Chargers",
+         "abbreviation": "LAC"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".091",
+          "value": 0.09090909
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "1-10",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "National Football Conference",
+   "abbreviation": "NFC",
+   "children": [
+    {
+     "name": "NFC East",
+     "abbreviation": "EAST",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "New York Giants",
+         "shortDisplayName": "Giants",
+         "abbreviation": "NYG"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".682",
+          "value": 0.6818182
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-3-1",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Washington Commanders",
+         "shortDisplayName": "Commanders",
+         "abbreviation": "WSH"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".500",
+          "value": 0.5
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-5-1",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Dallas Cowboys",
+         "shortDisplayName": "Cowboys",
+         "abbreviation": "DAL"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".417",
+          "value": 0.41666666
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-7",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Philadelphia Eagles",
+         "shortDisplayName": "Eagles",
+         "abbreviation": "PHI"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3.5",
+          "value": 3.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".364",
+          "value": 0.36363637
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-7",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "NFC North",
+     "abbreviation": "NORTH",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Chicago Bears",
+         "shortDisplayName": "Bears",
+         "abbreviation": "CHI"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".818",
+          "value": 0.8181818
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-2",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Detroit Lions",
+         "shortDisplayName": "Lions",
+         "abbreviation": "DET"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Minnesota Vikings",
+         "shortDisplayName": "Vikings",
+         "abbreviation": "MIN"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".727",
+          "value": 0.72727275
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-3",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Green Bay Packers",
+         "shortDisplayName": "Packers",
+         "abbreviation": "GB"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".545",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "6-5",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "NFC South",
+     "abbreviation": "SOUTH",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Carolina Panthers",
+         "shortDisplayName": "Panthers",
+         "abbreviation": "CAR"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".500",
+          "value": 0.5
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-5",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Tampa Bay Buccaneers",
+         "shortDisplayName": "Buccaneers",
+         "abbreviation": "TB"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".300",
+          "value": 0.3
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-7",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Atlanta Falcons",
+         "shortDisplayName": "Falcons",
+         "abbreviation": "ATL"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2.5",
+          "value": 2.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".273",
+          "value": 0.27272728
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-8",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New Orleans Saints",
+         "shortDisplayName": "Saints",
+         "abbreviation": "NO"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2.5",
+          "value": 2.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".273",
+          "value": 0.27272728
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-8",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "NFC West",
+     "abbreviation": "WEST",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "San Francisco 49ers",
+         "shortDisplayName": "49ers",
+         "abbreviation": "SF"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".909",
+          "value": 0.90909094
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-1",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Los Angeles Rams",
+         "shortDisplayName": "Rams",
+         "abbreviation": "LAR"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".636",
+          "value": 0.6363636
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-4",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Seattle Seahawks",
+         "shortDisplayName": "Seahawks",
+         "abbreviation": "SEA"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".545",
+          "value": 0.54545456
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "6-5",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Arizona Cardinals",
+         "shortDisplayName": "Cardinals",
+         "abbreviation": "ARI"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7.5",
+          "value": 7.5
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "ties",
+          "type": "ties",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "winPercent",
+          "type": "winpercent",
+          "displayValue": ".250",
+          "value": 0.25
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-9",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

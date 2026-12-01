@@ -4,20 +4,30 @@
 // (collector/collect.ts) uploads to KV every 15 min. No ESPN fetching or parsing here,
 // which keeps each request well under the Workers Free plan's 10 ms CPU limit.
 //
+// /api/standings reads the "standings" key the same collector refreshes about every 3 h.
+//
 // Local dev: set LIVE_FETCH=1 in .dev.vars (gitignored, see .dev.vars.example) to fetch
 // ESPN live instead, so `npm run dev` works without a snapshot in local KV.
-import type { EventsResponse, Snapshot, SportEvent } from "../shared/types";
+import type {
+  EventsResponse, LeagueStandings, Snapshot, SportEvent, StandingsResponse, StandingsSnapshot,
+} from "../shared/types";
 import { LEAGUES, WINDOW_HOURS } from "./leagues";
 import { fetchLeague, inWindow } from "./espn";
+import { STANDINGS, fetchStandings } from "./standings";
 
 const CACHE_SECONDS = 60;          // how long one response is reused (memory + edge cache)
 const SNAPSHOT_KEY = "snapshot";   // must match collector/collect.ts
 const SNAPSHOT_STALE_MINUTES = 60; // older than this = collector has stopped; flag every league
 
+const STANDINGS_KEY = "standings";       // must match collector/collect.ts
+const STANDINGS_CACHE_SECONDS = 300;     // standings change every ~3 h, so cache longer
+const STANDINGS_STALE_HOURS = 12;        // a league older than this is flagged "older data"
+
 type WorkerEnv = Env & { LIVE_FETCH?: string };
 
 // Per-isolate memory cache. Helps on workers.dev, where the Cache API does nothing.
 let memo: { at: number; body: string } | null = null;
+let standingsMemo: { at: number; body: string } | null = null;
 
 function finish(now: number, generatedAt: string, used: SportEvent[], stale: string[], failed: string[]): EventsResponse {
   const events = used
@@ -66,13 +76,71 @@ async function live(): Promise<EventsResponse> {
   return finish(now, new Date(now).toISOString(), used, [], failed);
 }
 
-function jsonResponse(body: string): Response {
+function jsonResponse(body: string, maxAge = CACHE_SECONDS): Response {
   return new Response(body, {
     headers: {
       "content-type": "application/json; charset=utf-8",
-      "cache-control": `public, max-age=${CACHE_SECONDS}`,
+      "cache-control": `public, max-age=${maxAge}`,
     },
   });
+}
+
+// ---------- standings ----------
+
+function finishStandings(now: number, generatedAt: string, leagues: Record<string, LeagueStandings>): StandingsResponse {
+  const out: LeagueStandings[] = [];
+  const stale: string[] = [];
+  const failed: string[] = [];
+  for (const cfg of STANDINGS) {
+    const lg = leagues[cfg.key];
+    const name = LEAGUES.find((l) => l.key === cfg.key)?.name ?? cfg.key;
+    if (!lg) {
+      failed.push(name);
+      continue;
+    }
+    out.push(lg);
+    if (now - Date.parse(lg.savedAt) > STANDINGS_STALE_HOURS * 3_600_000) stale.push(name);
+  }
+  out.sort((a, b) => a.sportOrder - b.sportOrder || a.leagueOrder - b.leagueOrder);
+  return { generatedAt, leagues: out, stale, failed };
+}
+
+async function standingsFromKv(env: WorkerEnv): Promise<StandingsResponse> {
+  const now = Date.now();
+  const snap = await env.LAST_GOOD.get<StandingsSnapshot>(STANDINGS_KEY, "json").catch(() => null);
+  if (!snap) console.error(`KV key "${STANDINGS_KEY}" missing: has the collector refreshed standings yet?`);
+  return finishStandings(now, snap?.savedAt ?? new Date(now).toISOString(), snap?.leagues ?? {});
+}
+
+// Local dev only (LIVE_FETCH=1).
+async function standingsLive(): Promise<StandingsResponse> {
+  const now = Date.now();
+  const savedAt = new Date(now).toISOString();
+  const results = await Promise.allSettled(STANDINGS.map((cfg) => fetchStandings(cfg, savedAt)));
+  const leagues: Record<string, LeagueStandings> = {};
+  results.forEach((r, i) => {
+    if (r.status === "fulfilled") leagues[STANDINGS[i].key] = r.value;
+    else console.error(`standings ${STANDINGS[i].key} failed:`, String(r.reason));
+  });
+  return finishStandings(now, savedAt, leagues);
+}
+
+async function handleStandings(request: Request, env: WorkerEnv, ctx: ExecutionContext): Promise<Response> {
+  if (standingsMemo && Date.now() - standingsMemo.at < STANDINGS_CACHE_SECONDS * 1000) {
+    return jsonResponse(standingsMemo.body, STANDINGS_CACHE_SECONDS);
+  }
+
+  const cache = caches.default;
+  const key = new Request(new URL("/api/standings", request.url).toString());
+  const hit = await cache.match(key);
+  if (hit) return hit;
+
+  const data = env.LIVE_FETCH === "1" ? await standingsLive() : await standingsFromKv(env);
+  const body = JSON.stringify(data);
+  standingsMemo = { at: Date.now(), body };
+  const res = jsonResponse(body, STANDINGS_CACHE_SECONDS);
+  ctx.waitUntil(cache.put(key, res.clone()));
+  return res;
 }
 
 async function handleEvents(request: Request, env: WorkerEnv, ctx: ExecutionContext): Promise<Response> {
@@ -96,6 +164,7 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === "/api/events") return handleEvents(request, env, ctx);
+    if (url.pathname === "/api/standings") return handleStandings(request, env, ctx);
 
     if (url.pathname === "/api/health") {
       return Response.json({ ok: true, time: new Date().toISOString() });

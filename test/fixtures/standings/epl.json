@@ -1,0 +1,916 @@
+{
+ "name": "English Premier League",
+ "abbreviation": "Premier League",
+ "children": [
+  {
+   "name": "2026-27 English Premier League",
+   "abbreviation": "2026-2027",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026-27 English Premier League",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Arsenal",
+       "shortDisplayName": "Arsenal",
+       "abbreviation": "ARS"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "29",
+        "value": 29.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-2-1",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Manchester City",
+       "shortDisplayName": "Man City",
+       "abbreviation": "MNC"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "23",
+        "value": 23.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-2-3",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Brighton & Hove Albion",
+       "shortDisplayName": "Brighton",
+       "abbreviation": "BHA"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "22",
+        "value": 22.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-1-4",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Liverpool",
+       "shortDisplayName": "Liverpool",
+       "abbreviation": "LIV"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "22",
+        "value": 22.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-4-2",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "AFC Bournemouth",
+       "shortDisplayName": "Bournemouth",
+       "abbreviation": "BOU"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "21",
+        "value": 21.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-3-3",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Brentford",
+       "shortDisplayName": "Brentford",
+       "abbreviation": "BRE"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "20",
+        "value": 20.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-5-2",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Leeds United",
+       "shortDisplayName": "Leeds",
+       "abbreviation": "LEE"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "20",
+        "value": 20.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-5-2",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Tottenham Hotspur",
+       "shortDisplayName": "Spurs",
+       "abbreviation": "TOT"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "18",
+        "value": 18.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-3-4",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Hull City",
+       "shortDisplayName": "Hull",
+       "abbreviation": "HUL"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-5-3",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Everton",
+       "shortDisplayName": "Everton",
+       "abbreviation": "EVE"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-5-3",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Chelsea",
+       "shortDisplayName": "Chelsea",
+       "abbreviation": "CHE"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-1-6",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Newcastle United",
+       "shortDisplayName": "Newcastle",
+       "abbreviation": "NEW"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-4-4",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Aston Villa",
+       "shortDisplayName": "Aston Villa",
+       "abbreviation": "AVL"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-6-3",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Nottingham Forest",
+       "shortDisplayName": "Nottm Forest",
+       "abbreviation": "NFO"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-3-6",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Ipswich Town",
+       "shortDisplayName": "Ipswich",
+       "abbreviation": "IPS"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-3-6",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Coventry City",
+       "shortDisplayName": "Coventry",
+       "abbreviation": "COV"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "0",
+        "value": 0.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-0-8",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Fulham",
+       "shortDisplayName": "Fulham",
+       "abbreviation": "FUL"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-5-5",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Sunderland",
+       "shortDisplayName": "Sunderland",
+       "abbreviation": "SUN"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "18",
+        "value": 18.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-3-7",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Manchester United",
+       "shortDisplayName": "Man Utd",
+       "abbreviation": "MAN"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "19",
+        "value": 19.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "1-5-6",
+        "value": null
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Crystal Palace",
+       "shortDisplayName": "C Palace",
+       "abbreviation": "CRY"
+      },
+      "stats": [
+       {
+        "name": "losses",
+        "type": "losses",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "points",
+        "type": "points",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "ties",
+        "type": "ties",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "rank",
+        "type": "rank",
+        "displayValue": "20",
+        "value": 20.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-1-9",
+        "value": null
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

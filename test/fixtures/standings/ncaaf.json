@@ -1,0 +1,7169 @@
+{
+ "name": "FBS",
+ "children": [
+  {
+   "name": "American Conference",
+   "abbreviation": "American",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "UTSA Roadrunners",
+       "shortDisplayName": "UTSA",
+       "abbreviation": "UTSA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "North Texas Mean Green",
+       "shortDisplayName": "North Texas",
+       "abbreviation": "UNT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Memphis Tigers",
+       "shortDisplayName": "Memphis",
+       "abbreviation": "MEM"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Florida Atlantic Owls",
+       "shortDisplayName": "FAU",
+       "abbreviation": "FAU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "East Carolina Pirates",
+       "shortDisplayName": "East Carolina",
+       "abbreviation": "ECU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Tulsa Golden Hurricane",
+       "shortDisplayName": "Tulsa",
+       "abbreviation": "TLSA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "South Florida Bulls",
+       "shortDisplayName": "South Florida",
+       "abbreviation": "USF"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Army Black Knights",
+       "shortDisplayName": "Army",
+       "abbreviation": "ARMY"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3.5",
+        "value": 3.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UAB Blazers",
+       "shortDisplayName": "UAB",
+       "abbreviation": "UAB"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Tulane Green Wave",
+       "shortDisplayName": "Tulane",
+       "abbreviation": "TULN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Navy Midshipmen",
+       "shortDisplayName": "Navy",
+       "abbreviation": "NAVY"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Temple Owls",
+       "shortDisplayName": "Temple",
+       "abbreviation": "TEM"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5.5",
+        "value": 5.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Rice Owls",
+       "shortDisplayName": "Rice",
+       "abbreviation": "RICE"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-10",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Charlotte 49ers",
+       "shortDisplayName": "Charlotte",
+       "abbreviation": "CLT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "1-11",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "0",
+        "value": 0.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Atlantic Coast Conference",
+   "abbreviation": "acc",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Miami Hurricanes",
+       "shortDisplayName": "Miami",
+       "abbreviation": "MIA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "7",
+        "value": 7.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Wake Forest Demon Deacons",
+       "shortDisplayName": "Wake Forest",
+       "abbreviation": "WAKE"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Louisville Cardinals",
+       "shortDisplayName": "Louisville",
+       "abbreviation": "LOU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Clemson Tigers",
+       "shortDisplayName": "Clemson",
+       "abbreviation": "CLEM"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Stanford Cardinal",
+       "shortDisplayName": "Stanford",
+       "abbreviation": "STAN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "SMU Mustangs",
+       "shortDisplayName": "SMU",
+       "abbreviation": "SMU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Virginia Cavaliers",
+       "shortDisplayName": "Virginia",
+       "abbreviation": "UVA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Duke Blue Devils",
+       "shortDisplayName": "Duke",
+       "abbreviation": "DUKE"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "North Carolina Tar Heels",
+       "shortDisplayName": "North Carolina",
+       "abbreviation": "UNC"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Pittsburgh Panthers",
+       "shortDisplayName": "Pitt",
+       "abbreviation": "PITT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Virginia Tech Hokies",
+       "shortDisplayName": "Virginia Tech",
+       "abbreviation": "VT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3.5",
+        "value": 3.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Florida State Seminoles",
+       "shortDisplayName": "Florida St",
+       "abbreviation": "FSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Boston College Eagles",
+       "shortDisplayName": "Boston College",
+       "abbreviation": "BC"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Syracuse Orange",
+       "shortDisplayName": "Syracuse",
+       "abbreviation": "SYR"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "NC State Wolfpack",
+       "shortDisplayName": "NC State",
+       "abbreviation": "NCSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "California Golden Bears",
+       "shortDisplayName": "California",
+       "abbreviation": "CAL"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Georgia Tech Yellow Jackets",
+       "shortDisplayName": "Georgia Tech",
+       "abbreviation": "GT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Big 12 Conference",
+   "abbreviation": "big12",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Utah Utes",
+       "shortDisplayName": "Utah",
+       "abbreviation": "UTAH"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "12-0",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "7",
+        "value": 7.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Texas Tech Red Raiders",
+       "shortDisplayName": "Texas Tech",
+       "abbreviation": "TTU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "7",
+        "value": 7.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "BYU Cougars",
+       "shortDisplayName": "BYU",
+       "abbreviation": "BYU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "7",
+        "value": 7.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Houston Cougars",
+       "shortDisplayName": "Houston",
+       "abbreviation": "HOU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Arizona Wildcats",
+       "shortDisplayName": "Arizona",
+       "abbreviation": "ARIZ"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Oklahoma State Cowboys",
+       "shortDisplayName": "Oklahoma St",
+       "abbreviation": "OKST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Baylor Bears",
+       "shortDisplayName": "Baylor",
+       "abbreviation": "BAY"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Arizona State Sun Devils",
+       "shortDisplayName": "Arizona St",
+       "abbreviation": "ASU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UCF Knights",
+       "shortDisplayName": "UCF",
+       "abbreviation": "UCF"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Iowa State Cyclones",
+       "shortDisplayName": "Iowa State",
+       "abbreviation": "ISU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Cincinnati Bearcats",
+       "shortDisplayName": "Cincinnati",
+       "abbreviation": "CIN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Colorado Buffaloes",
+       "shortDisplayName": "Colorado",
+       "abbreviation": "COLO"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "TCU Horned Frogs",
+       "shortDisplayName": "TCU",
+       "abbreviation": "TCU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "West Virginia Mountaineers",
+       "shortDisplayName": "West Virginia",
+       "abbreviation": "WVU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Kansas Jayhawks",
+       "shortDisplayName": "Kansas",
+       "abbreviation": "KU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3.5",
+        "value": 3.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Kansas State Wildcats",
+       "shortDisplayName": "Kansas St",
+       "abbreviation": "KSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Big Ten Conference",
+   "abbreviation": "big10",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Indiana Hoosiers",
+       "shortDisplayName": "Indiana",
+       "abbreviation": "IU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "7",
+        "value": 7.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Iowa Hawkeyes",
+       "shortDisplayName": "Iowa",
+       "abbreviation": "IOWA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UCLA Bruins",
+       "shortDisplayName": "UCLA",
+       "abbreviation": "UCLA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "USC Trojans",
+       "shortDisplayName": "USC",
+       "abbreviation": "USC"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Oregon Ducks",
+       "shortDisplayName": "Oregon",
+       "abbreviation": "ORE"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Wisconsin Badgers",
+       "shortDisplayName": "Wisconsin",
+       "abbreviation": "WIS"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Ohio State Buckeyes",
+       "shortDisplayName": "Ohio State",
+       "abbreviation": "OSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Washington Huskies",
+       "shortDisplayName": "Washington",
+       "abbreviation": "WASH"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Northwestern Wildcats",
+       "shortDisplayName": "Northwestern",
+       "abbreviation": "NU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Penn State Nittany Lions",
+       "shortDisplayName": "Penn State",
+       "abbreviation": "PSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Nebraska Cornhuskers",
+       "shortDisplayName": "Nebraska",
+       "abbreviation": "NEB"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Illinois Fighting Illini",
+       "shortDisplayName": "Illinois",
+       "abbreviation": "ILL"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Minnesota Golden Gophers",
+       "shortDisplayName": "Minnesota",
+       "abbreviation": "MINN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Michigan Wolverines",
+       "shortDisplayName": "Michigan",
+       "abbreviation": "MICH"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Michigan State Spartans",
+       "shortDisplayName": "Michigan St",
+       "abbreviation": "MSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Maryland Terrapins",
+       "shortDisplayName": "Maryland",
+       "abbreviation": "MD"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Rutgers Scarlet Knights",
+       "shortDisplayName": "Rutgers",
+       "abbreviation": "RUTG"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5.5",
+        "value": 5.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "17",
+        "value": 17.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Purdue Boilermakers",
+       "shortDisplayName": "Purdue",
+       "abbreviation": "PUR"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "18",
+        "value": 18.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "18",
+        "value": 18.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Conference USA",
+   "abbreviation": "usa",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Liberty Flames",
+       "shortDisplayName": "Liberty",
+       "abbreviation": "LIB"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Jacksonville State Gamecocks",
+       "shortDisplayName": "Jax State",
+       "abbreviation": "JXST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Middle Tennessee Blue Raiders",
+       "shortDisplayName": "MTSU",
+       "abbreviation": "MTSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Kennesaw State Owls",
+       "shortDisplayName": "Kennesaw St",
+       "abbreviation": "KENN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Delaware Blue Hens",
+       "shortDisplayName": "Delaware",
+       "abbreviation": "DEL"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Florida International Panthers",
+       "shortDisplayName": "FIU",
+       "abbreviation": "FIU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Western Kentucky Hilltoppers",
+       "shortDisplayName": "Western KY",
+       "abbreviation": "WKU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Missouri State Bears",
+       "shortDisplayName": "Missouri St",
+       "abbreviation": "MOST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "New Mexico State Aggies",
+       "shortDisplayName": "New Mexico St",
+       "abbreviation": "NMSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Sam Houston Bearkats",
+       "shortDisplayName": "Sam Houston",
+       "abbreviation": "SHSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "1-11",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "FBS Independents",
+   "abbreviation": "ind",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Notre Dame Fighting Irish",
+       "shortDisplayName": "Notre Dame",
+       "abbreviation": "ND"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UConn Huskies",
+       "shortDisplayName": "UConn",
+       "abbreviation": "CONN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Mid-American Conference",
+   "abbreviation": "midam",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Toledo Rockets",
+       "shortDisplayName": "Toledo",
+       "abbreviation": "TOL"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Buffalo Bulls",
+       "shortDisplayName": "Buffalo",
+       "abbreviation": "BUFF"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Miami (OH) RedHawks",
+       "shortDisplayName": "Miami OH",
+       "abbreviation": "M-OH"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Ohio Bobcats",
+       "shortDisplayName": "Ohio",
+       "abbreviation": "OHIO"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Western Michigan Broncos",
+       "shortDisplayName": "W Michigan",
+       "abbreviation": "WMU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Central Michigan Chippewas",
+       "shortDisplayName": "C Michigan",
+       "abbreviation": "CMU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Massachusetts Minutemen",
+       "shortDisplayName": "UMass",
+       "abbreviation": "MASS"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Eastern Michigan Eagles",
+       "shortDisplayName": "E Michigan",
+       "abbreviation": "EMU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Bowling Green Falcons",
+       "shortDisplayName": "Bowling Green",
+       "abbreviation": "BGSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3.5",
+        "value": 3.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Kent State Golden Flashes",
+       "shortDisplayName": "Kent State",
+       "abbreviation": "KENT"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Ball State Cardinals",
+       "shortDisplayName": "Ball State",
+       "abbreviation": "BALL"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Akron Zips",
+       "shortDisplayName": "Akron",
+       "abbreviation": "AKR"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-10",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Sacramento State Hornets",
+       "shortDisplayName": "Sacramento St",
+       "abbreviation": "SAC"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "2-10",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3.5",
+        "value": 3.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Mountain West Conference",
+   "abbreviation": "mwest",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "New Mexico Lobos",
+       "shortDisplayName": "New Mexico",
+       "abbreviation": "UNM"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "North Dakota State Bison",
+       "shortDisplayName": "N Dakota St",
+       "abbreviation": "NDSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Air Force Falcons",
+       "shortDisplayName": "Air Force",
+       "abbreviation": "AFA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UNLV Rebels",
+       "shortDisplayName": "UNLV",
+       "abbreviation": "UNLV"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Wyoming Cowboys",
+       "shortDisplayName": "Wyoming",
+       "abbreviation": "WYO"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Nevada Wolf Pack",
+       "shortDisplayName": "Nevada",
+       "abbreviation": "NEV"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "San Jos\u00e9 State Spartans",
+       "shortDisplayName": "San Jos\u00e9 St",
+       "abbreviation": "SJSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5.5",
+        "value": 5.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Hawai'i Rainbow Warriors",
+       "shortDisplayName": "Hawai'i",
+       "abbreviation": "HAW"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "2",
+        "value": 2.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Northern Illinois Huskies",
+       "shortDisplayName": "N Illinois",
+       "abbreviation": "NIU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "1-11",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "4.5",
+        "value": 4.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "UTEP Miners",
+       "shortDisplayName": "UTEP",
+       "abbreviation": "UTEP"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "1-11",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "1",
+        "value": 1.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Pac-12 Conference",
+   "abbreviation": "pac12",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Boise State Broncos",
+       "shortDisplayName": "Boise St",
+       "abbreviation": "BOIS"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Texas State Bobcats",
+       "shortDisplayName": "Texas St",
+       "abbreviation": "TXST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Oregon State Beavers",
+       "shortDisplayName": "Oregon St",
+       "abbreviation": "ORST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "San Diego State Aztecs",
+       "shortDisplayName": "San Diego St",
+       "abbreviation": "SDSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Fresno State Bulldogs",
+       "shortDisplayName": "Fresno St",
+       "abbreviation": "FRES"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Utah State Aggies",
+       "shortDisplayName": "Utah State",
+       "abbreviation": "USU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "0.5",
+        "value": 0.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Washington State Cougars",
+       "shortDisplayName": "Washington St",
+       "abbreviation": "WSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2.5",
+        "value": 2.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Colorado State Rams",
+       "shortDisplayName": "Colorado St",
+       "abbreviation": "CSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "3-9",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Southeastern Conference",
+   "abbreviation": "sec",
+   "standings": {
+    "season": 2026,
+    "seasonDisplayName": "2026",
+    "entries": [
+     {
+      "team": {
+       "displayName": "Georgia Bulldogs",
+       "shortDisplayName": "Georgia",
+       "abbreviation": "UGA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "11-1",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Texas Longhorns",
+       "shortDisplayName": "Texas",
+       "abbreviation": "TEX"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Tennessee Volunteers",
+       "shortDisplayName": "Tennessee",
+       "abbreviation": "TENN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "10-2",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Alabama Crimson Tide",
+       "shortDisplayName": "Alabama",
+       "abbreviation": "ALA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "9-3",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Oklahoma Sooners",
+       "shortDisplayName": "Oklahoma",
+       "abbreviation": "OU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Florida Gators",
+       "shortDisplayName": "Florida",
+       "abbreviation": "FLA"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Ole Miss Rebels",
+       "shortDisplayName": "Ole Miss",
+       "abbreviation": "MISS"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "-",
+        "value": 0.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "6",
+        "value": 6.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Auburn Tigers",
+       "shortDisplayName": "Auburn",
+       "abbreviation": "AUB"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1.5",
+        "value": 1.5
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Kentucky Wildcats",
+       "shortDisplayName": "Kentucky",
+       "abbreviation": "UK"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "9",
+        "value": 9.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "8",
+        "value": 8.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "8-4",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "LSU Tigers",
+       "shortDisplayName": "LSU",
+       "abbreviation": "LSU"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "10",
+        "value": 10.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Missouri Tigers",
+       "shortDisplayName": "Missouri",
+       "abbreviation": "MIZ"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "7-5",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "1",
+        "value": 1.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "11",
+        "value": 11.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "5",
+        "value": 5.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "South Carolina Gamecocks",
+       "shortDisplayName": "South Carolina",
+       "abbreviation": "SC"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "6-6",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "12",
+        "value": 12.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Mississippi State Bulldogs",
+       "shortDisplayName": "Mississippi St",
+       "abbreviation": "MSST"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "6",
+        "value": 6.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "13",
+        "value": 13.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "5",
+        "value": 5.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "5-7",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Arkansas Razorbacks",
+       "shortDisplayName": "Arkansas",
+       "abbreviation": "ARK"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "14",
+        "value": 14.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Texas A&M Aggies",
+       "shortDisplayName": "Texas A&M",
+       "abbreviation": "TA&M"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "15",
+        "value": 15.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "2",
+        "value": 2.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "4",
+        "value": 4.0
+       }
+      ]
+     },
+     {
+      "team": {
+       "displayName": "Vanderbilt Commodores",
+       "shortDisplayName": "Vanderbilt",
+       "abbreviation": "VAN"
+      },
+      "stats": [
+       {
+        "name": "gamesBehind",
+        "type": "gamesbehind",
+        "displayValue": "7",
+        "value": 7.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "wins",
+        "displayValue": "4",
+        "value": 4.0
+       },
+       {
+        "name": "overall",
+        "type": "total",
+        "displayValue": "4-8",
+        "value": null
+       },
+       {
+        "name": "gamesBehind",
+        "type": "homerecord_gamesbehind",
+        "displayValue": "3",
+        "value": 3.0
+       },
+       {
+        "name": "playoffSeed",
+        "type": "homerecord_playoffseed",
+        "displayValue": "16",
+        "value": 16.0
+       },
+       {
+        "name": "wins",
+        "type": "homerecord_wins",
+        "displayValue": "3",
+        "value": 3.0
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sun Belt Conference",
+   "abbreviation": "belt",
+   "children": [
+    {
+     "name": "Sun Belt - East",
+     "abbreviation": "belte",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "James Madison Dukes",
+         "shortDisplayName": "James Madison",
+         "abbreviation": "JMU"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-3",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "5",
+          "value": 5.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Georgia Southern Eagles",
+         "shortDisplayName": "GA Southern",
+         "abbreviation": "GASO"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "8-4",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "4",
+          "value": 4.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "App State Mountaineers",
+         "shortDisplayName": "App State",
+         "abbreviation": "APP"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-5",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "4",
+          "value": 4.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Marshall Thundering Herd",
+         "shortDisplayName": "Marshall",
+         "abbreviation": "MRSH"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-5",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "4",
+          "value": 4.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Georgia State Panthers",
+         "shortDisplayName": "Georgia St",
+         "abbreviation": "GAST"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-7",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "3",
+          "value": 3.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Coastal Carolina Chanticleers",
+         "shortDisplayName": "Coastal",
+         "abbreviation": "CCU"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-8",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "2",
+          "value": 2.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Old Dominion Monarchs",
+         "shortDisplayName": "Old Dominion",
+         "abbreviation": "ODU"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "3-9",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "1",
+          "value": 1.0
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sun Belt - West",
+     "abbreviation": "beltw",
+     "standings": {
+      "season": 2026,
+      "seasonDisplayName": "2026",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Louisiana Tech Bulldogs",
+         "shortDisplayName": "Louisiana Tech",
+         "abbreviation": "LT"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-3",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "6",
+          "value": 6.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Louisiana Ragin' Cajuns",
+         "shortDisplayName": "Louisiana",
+         "abbreviation": "UL"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-3",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "6",
+          "value": 6.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "South Alabama Jaguars",
+         "shortDisplayName": "South Alabama",
+         "abbreviation": "USA"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "7-5",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "5",
+          "value": 5.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Arkansas State Red Wolves",
+         "shortDisplayName": "Arkansas St",
+         "abbreviation": "ARST"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "5-7",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "4",
+          "value": 4.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Southern Miss Golden Eagles",
+         "shortDisplayName": "Southern Miss",
+         "abbreviation": "USM"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-8",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "2",
+          "value": 2.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Troy Trojans",
+         "shortDisplayName": "Troy",
+         "abbreviation": "TROY"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "4-8",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "3",
+          "value": 3.0
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "UL Monroe Warhawks",
+         "shortDisplayName": "UL Monroe",
+         "abbreviation": "ULM"
+        },
+        "stats": [
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "2-10",
+          "value": null
+         },
+         {
+          "name": "gamesBehind",
+          "type": "homerecord_gamesbehind",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "homerecord_playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "wins",
+          "type": "homerecord_wins",
+          "displayValue": "0",
+          "value": 0.0
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1690 @@
+{
+ "name": "National Hockey League",
+ "abbreviation": "NHL",
+ "children": [
+  {
+   "name": "Eastern Conference",
+   "abbreviation": "East",
+   "children": [
+    {
+     "name": "Atlantic Division",
+     "abbreviation": "ATL",
+     "standings": {
+      "season": 2027,
+      "seasonDisplayName": "2026-27",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Ottawa Senators",
+         "shortDisplayName": "Senators",
+         "abbreviation": "OTT"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "39",
+          "value": 39.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "18",
+          "value": 18.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "18-8-3, 39 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Tampa Bay Lightning",
+         "shortDisplayName": "Lightning",
+         "abbreviation": "TB"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "34",
+          "value": 34.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "16-8-2, 34 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Boston Bruins",
+         "shortDisplayName": "Bruins",
+         "abbreviation": "BOS"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "33",
+          "value": 33.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "16-9-1, 33 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Florida Panthers",
+         "shortDisplayName": "Panthers",
+         "abbreviation": "FLA"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "33",
+          "value": 33.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "15-9-3, 33 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Montreal Canadiens",
+         "shortDisplayName": "Canadiens",
+         "abbreviation": "MTL"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "32",
+          "value": 32.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-9-4, 32 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Buffalo Sabres",
+         "shortDisplayName": "Sabres",
+         "abbreviation": "BUF"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "26",
+          "value": 26.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "11-11-4, 26 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Toronto Maple Leafs",
+         "shortDisplayName": "Maple Leafs",
+         "abbreviation": "TOR"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "24",
+          "value": 24.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-14-4, 24 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Detroit Red Wings",
+         "shortDisplayName": "Red Wings",
+         "abbreviation": "DET"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "23",
+          "value": 23.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-13-3, 23 PTS",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Metropolitan Division",
+     "abbreviation": "MET",
+     "standings": {
+      "season": 2027,
+      "seasonDisplayName": "2026-27",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Carolina Hurricanes",
+         "shortDisplayName": "Hurricanes",
+         "abbreviation": "CAR"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "43",
+          "value": 43.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "20",
+          "value": 20.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "20-3-3, 43 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New Jersey Devils",
+         "shortDisplayName": "Devils",
+         "abbreviation": "NJ"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "38",
+          "value": 38.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "19",
+          "value": 19.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "19-8-0, 38 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New York Islanders",
+         "shortDisplayName": "Islanders",
+         "abbreviation": "NYI"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "31",
+          "value": 31.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "13-8-5, 31 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "New York Rangers",
+         "shortDisplayName": "Rangers",
+         "abbreviation": "NYR"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "29",
+          "value": 29.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-11-1, 29 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Philadelphia Flyers",
+         "shortDisplayName": "Flyers",
+         "abbreviation": "PHI"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "17",
+          "value": 17.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "26",
+          "value": 26.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-13-6, 26 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Washington Capitals",
+         "shortDisplayName": "Capitals",
+         "abbreviation": "WSH"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "0",
+          "value": 0.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "19",
+          "value": 19.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "24",
+          "value": 24.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "12-12-0, 24 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Pittsburgh Penguins",
+         "shortDisplayName": "Penguins",
+         "abbreviation": "PIT"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "23",
+          "value": 23.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "20",
+          "value": 20.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-15-2, 20 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Columbus Blue Jackets",
+         "shortDisplayName": "Blue Jackets",
+         "abbreviation": "CBJ"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "24",
+          "value": 24.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "19",
+          "value": 19.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "9-14-1, 19 PTS",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Western Conference",
+   "abbreviation": "West",
+   "children": [
+    {
+     "name": "Central Division",
+     "abbreviation": "CEN",
+     "standings": {
+      "season": 2027,
+      "seasonDisplayName": "2026-27",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Minnesota Wild",
+         "shortDisplayName": "Wild",
+         "abbreviation": "MIN"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "42",
+          "value": 42.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "18",
+          "value": 18.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "18-5-6, 42 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Colorado Avalanche",
+         "shortDisplayName": "Avalanche",
+         "abbreviation": "COL"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "35",
+          "value": 35.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "16-7-3, 35 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Dallas Stars",
+         "shortDisplayName": "Stars",
+         "abbreviation": "DAL"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "34",
+          "value": 34.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "16-8-2, 34 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Nashville Predators",
+         "shortDisplayName": "Predators",
+         "abbreviation": "NSH"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "34",
+          "value": 34.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-7-6, 34 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Winnipeg Jets",
+         "shortDisplayName": "Jets",
+         "abbreviation": "WPG"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "32",
+          "value": 32.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-10-4, 32 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "St. Louis Blues",
+         "shortDisplayName": "Blues",
+         "abbreviation": "STL"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "8",
+          "value": 8.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "31",
+          "value": 31.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-10-3, 31 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Utah Mammoth",
+         "shortDisplayName": "Mammoth",
+         "abbreviation": "UTA"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "9",
+          "value": 9.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "31",
+          "value": 31.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "14-11-3, 31 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Chicago Blackhawks",
+         "shortDisplayName": "Blackhawks",
+         "abbreviation": "CHI"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "18",
+          "value": 18.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "13",
+          "value": 13.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "24",
+          "value": 24.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "11-14-2, 24 PTS",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Pacific Division",
+     "abbreviation": "PAC",
+     "standings": {
+      "season": 2027,
+      "seasonDisplayName": "2026-27",
+      "entries": [
+       {
+        "team": {
+         "displayName": "Edmonton Oilers",
+         "shortDisplayName": "Oilers",
+         "abbreviation": "EDM"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "4",
+          "value": 4.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "-",
+          "value": 0.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "40",
+          "value": 40.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "18",
+          "value": 18.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "18-7-4, 40 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Vegas Golden Knights",
+         "shortDisplayName": "Golden Knights",
+         "abbreviation": "VGK"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "5",
+          "value": 5.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "7",
+          "value": 7.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "3",
+          "value": 3.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "37",
+          "value": 37.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "16-7-5, 37 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Seattle Kraken",
+         "shortDisplayName": "Kraken",
+         "abbreviation": "SEA"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "26",
+          "value": 26.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "12-10-2, 26 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "San Jose Sharks",
+         "shortDisplayName": "Sharks",
+         "abbreviation": "SJ"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "26",
+          "value": 26.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "12-15-2, 26 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Anaheim Ducks",
+         "shortDisplayName": "Ducks",
+         "abbreviation": "ANA"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "1",
+          "value": 1.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "25",
+          "value": 25.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "12-15-1, 25 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Calgary Flames",
+         "shortDisplayName": "Flames",
+         "abbreviation": "CGY"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "24",
+          "value": 24.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "11",
+          "value": 11.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "11-15-2, 24 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Los Angeles Kings",
+         "shortDisplayName": "Kings",
+         "abbreviation": "LA"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "18",
+          "value": 18.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "12",
+          "value": 12.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "15",
+          "value": 15.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "22",
+          "value": 22.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "10",
+          "value": 10.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "10-12-2, 22 PTS",
+          "value": null
+         }
+        ]
+       },
+       {
+        "team": {
+         "displayName": "Vancouver Canucks",
+         "shortDisplayName": "Canucks",
+         "abbreviation": "VAN"
+        },
+        "stats": [
+         {
+          "name": "otLosses",
+          "type": "otlosses",
+          "displayValue": "2",
+          "value": 2.0
+         },
+         {
+          "name": "gamesBehind",
+          "type": "gamesbehind",
+          "displayValue": "26",
+          "value": 26.0
+         },
+         {
+          "name": "losses",
+          "type": "losses",
+          "displayValue": "21",
+          "value": 21.0
+         },
+         {
+          "name": "playoffSeed",
+          "type": "playoffseed",
+          "displayValue": "16",
+          "value": 16.0
+         },
+         {
+          "name": "points",
+          "type": "points",
+          "displayValue": "14",
+          "value": 14.0
+         },
+         {
+          "name": "wins",
+          "type": "wins",
+          "displayValue": "6",
+          "value": 6.0
+         },
+         {
+          "name": "overall",
+          "type": "total",
+          "displayValue": "6-21-2, 14 PTS",
+          "value": null
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
