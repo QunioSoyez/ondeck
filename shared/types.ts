@@ -55,3 +55,45 @@ export interface Snapshot {
   savedAt: string; // when the collector last ran
   leagues: Record<string, { savedAt: string; events: SportEvent[] }>;
 }
+
+// ---------- standings (the /standings/ page) ----------
+
+// One team (or F1 driver). `values` lines up with LeagueStandings.columns.
+export interface StandingRow {
+  name: string;     // "Buffalo Bills"
+  short: string;    // "Bills"
+  abbr: string;     // "BUF"
+  values: string[]; // e.g. ["10-1", ".909", "-"]
+}
+
+// One division / conference / table, already sorted and cut to the top 5.
+export interface StandingGroup {
+  title: string; // "AFC East", "Eastern Conference", "Premier League"
+  rows: StandingRow[];
+}
+
+export interface LeagueStandings {
+  key: string;         // league key from worker/leagues.ts ("nfl")
+  league: string;      // "NFL"
+  sport: string;       // "Football"
+  sportOrder: number;
+  leagueOrder: number;
+  season: string;      // "2026", "2026-27"
+  columns: string[];   // ["W-L-T", "PCT", "GB"]
+  groups: StandingGroup[];
+  savedAt: string;     // when this league was last fetched successfully
+}
+
+// What the collector stores in KV (key "standings"), refreshed about every 3 hours.
+export interface StandingsSnapshot {
+  savedAt: string; // when standings were last refreshed
+  leagues: Record<string, LeagueStandings>;
+}
+
+// What /api/standings returns to the page.
+export interface StandingsResponse {
+  generatedAt: string;
+  leagues: LeagueStandings[]; // in display order
+  stale: string[];            // league names whose data is over 12 h old
+  failed: string[];           // league names with no standings at all
+}
