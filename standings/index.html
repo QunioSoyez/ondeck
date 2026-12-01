@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="League standings: the top 5 of each division and conference." />
+    <title>OnDeck — Standings</title>
+    <link rel="icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-inner">
+        <a class="brand" href="/" aria-label="OnDeck home">
+          <img src="/images/OnDeck-Logo.svg" alt="OnDeck" width="132" height="76" />
+        </a>
+        <div class="updated" id="updated" aria-live="polite"></div>
+      </div>
+      <nav class="tabs" aria-label="Pages">
+        <a class="tab-link" href="/guide/#now">Now</a>
+        <a class="tab-link" href="/guide/#later">Next 24</a>
+        <a class="tab-link" href="/guide/#before">Last 24</a>
+        <a class="tab-link" href="/standings/" aria-current="page">Standings</a>
+      </nav>
+      <nav class="jump" id="jump" aria-label="Jump to sport"></nav>
+    </header>
+
+    <main id="panel" class="panel">
+      <p class="empty">Loading standings…</p>
+    </main>
+
+    <footer class="foot">
+      <p id="notice" class="notice" hidden></p>
+      <p>Top 5 of each division or conference. Standings from ESPN, refreshed every few hours.</p>
+      <p><a href="/about/">About OnDeck</a></p>
+    </footer>
+
+    <script type="module" src="/src/standings.ts"></script>
+  </body>
+</html>

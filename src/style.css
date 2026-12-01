@@ -177,6 +177,48 @@ button { font: inherit; color: inherit; }
 .hero-tab .count:empty { display: none; }
 .hero-tab .count.live { background: var(--red); color: #fff; }
 
+/* ---------- standings page (/standings/) ---------- */
+/* "Standings" link in the tab row: looks like a tab, but it's a link to another page. */
+.tab-link {
+  flex: 1; text-align: center; text-decoration: none;
+  padding: 12px 8px 10px; font-weight: 700; font-size: 1rem; letter-spacing: 0.02em;
+  color: var(--muted); border-bottom: 3px solid transparent;
+}
+.tab-link:hover { color: var(--text); }
+.tab-link[aria-current="page"] { color: var(--text); border-bottom-color: var(--red); }
+
+.sport-head {
+  margin: 0 0 10px; padding: 4px 0; display: flex; align-items: center; gap: 10px;
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+}
+.sport-head::before { content: ""; width: 4px; height: 1.1em; background: var(--red); border-radius: 2px; }
+.league > h3 .season { color: var(--muted); font-weight: 600; margin-left: 6px; }
+
+.sgroup + .sgroup { border-top: 1px solid var(--line); }
+.sgroup > h4 {
+  margin: 0; padding: 8px 14px 2px; font-size: 0.75rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted);
+}
+.stand { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.stand th, .stand td { padding: 6px 14px; text-align: left; white-space: nowrap; }
+.stand th { font-size: 0.7rem; font-weight: 700; color: var(--dim); text-transform: uppercase; letter-spacing: 0.06em; }
+.stand td { font-size: 0.9rem; border-top: 1px solid var(--line); }
+.stand .pos { width: 2.2em; color: var(--dim); padding-right: 0; }
+.stand .tm { width: 100%; font-weight: 600; }
+.stand .num { text-align: right; color: var(--muted); }
+.stand tbody tr:first-child .tm { color: var(--text); }
+.stand .tm .short { display: none; }
+
+.hero-link { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+.hero-link:hover { color: var(--text); }
+
+@media (max-width: 600px) {
+  .tab-link { font-size: 0.95rem; padding: 10px 4px 8px; }
+  .stand th, .stand td { padding: 6px 8px; }
+  .stand .tm .full { display: none; }
+  .stand .tm .short { display: inline; }
+}
+
 /* ---------- links + about page ---------- */
 .foot a, .back { color: var(--muted); }
 .foot a:hover, .back:hover { color: var(--text); }
@@ -186,4 +228,5 @@ button { font: inherit; color: inherit; }
 .prose h2 { font-size: 1.05rem; margin: 28px 0 6px; color: var(--screen); }
 .prose p, .prose li { color: var(--text); }
 .prose ul { padding-left: 1.2em; }
+.prose a { color: var(--screen); }
 .prose li { margin-bottom: 6px; }
