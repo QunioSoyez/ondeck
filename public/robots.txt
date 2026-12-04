@@ -1,0 +1,7 @@
+# robots.txt for https://whatsondeck.live
+# Allow everything except the Worker API.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://whatsondeck.live/sitemap.xml

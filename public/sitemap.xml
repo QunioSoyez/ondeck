@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sitemap for https://whatsondeck.live. Hand-maintained: matches the page list in vite.config.ts. -->
+<!-- Folder pages end with "/" because Cloudflare serves /about as /about/. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://whatsondeck.live/</loc></url>
+  <url><loc>https://whatsondeck.live/guide/</loc></url>
+  <url><loc>https://whatsondeck.live/standings/</loc></url>
+  <url><loc>https://whatsondeck.live/about/</loc></url>
+</urlset>
