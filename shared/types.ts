@@ -2,7 +2,7 @@
 
 export type Status = "pre" | "in" | "post";
 export type Flag = "postponed" | "canceled" | "delayed" | "suspended" | null;
-export type EventKind = "team" | "golf" | "racing" | "fighting";
+export type EventKind = "team" | "golf" | "racing" | "fighting" | "tennis";
 
 export interface Side {
   name: string;        // "New York Knicks"
@@ -32,9 +32,9 @@ export interface SportEvent {
   home: Side | null;      // team games only
   neutral: boolean;       // neutral site: show "vs" instead of "@"
   start: string;          // ISO time (UTC)
-  end: string | null;     // multi-day events (golf) only
+  end: string | null;     // multi-day events (golf, tennis) only
   status: Status;
-  detail: string | null;  // golf only, e.g. "Round 3"
+  detail: string | null;  // golf / tennis only, e.g. "Round 3", "Next: Final"
   flag: Flag;
   result: string | null;  // finished non-team events, e.g. "Winner: K. Antonelli"
   networks: Network[];

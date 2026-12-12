@@ -10,7 +10,7 @@ export const FINISHED_BUFFER_HOURS = 4;
 
 // Sport display order.
 export const SPORT_ORDER = [
-  "Football", "Basketball", "Baseball", "Hockey", "Soccer", "Golf", "Racing", "Fighting",
+  "Football", "Basketball", "Baseball", "Hockey", "Soccer", "Golf", "Tennis", "Racing", "Fighting",
 ];
 
 export interface League {
@@ -21,8 +21,9 @@ export interface League {
   kind: EventKind;
   query?: string;    // extra ESPN query params
   college?: boolean; // apply the Top 25 / national TV filter
-  // perDay  = one request per Eastern date (team sports; ESPN rejects date ranges)
-  // range   = one request with dates=YYYYMMDD-YYYYMMDD (works for F1 / UFC)
+  // perDay  = one request per Eastern date (team sports: ESPN rejects date ranges;
+  //           tennis: ranges skip tournaments already under way)
+  // range   = one request with dates=YYYYMMDD-YYYYMMDD (works for racing / MMA)
   // current = ESPN's default board (golf: shows the current/next tournament)
   fetchMode: "perDay" | "range" | "current";
 }
@@ -43,6 +44,8 @@ export const LEAGUES: League[] = [
   { key: "mls",   sport: "Soccer",     name: "MLS",   path: "soccer/usa.1", kind: "team", fetchMode: "perDay" },
   { key: "pga",   sport: "Golf",       name: "PGA Tour", path: "golf/pga", kind: "golf", fetchMode: "current" },
   { key: "dpwt",  sport: "Golf",       name: "DP World Tour", path: "golf/eur", kind: "golf", fetchMode: "current" },
+  { key: "atp",   sport: "Tennis",     name: "ATP",   path: "tennis/atp", kind: "tennis", fetchMode: "perDay" },
+  { key: "wta",   sport: "Tennis",     name: "WTA",   path: "tennis/wta", kind: "tennis", fetchMode: "perDay" },
   { key: "f1",    sport: "Racing",     name: "F1",    path: "racing/f1", kind: "racing", fetchMode: "range" },
   { key: "nascar", sport: "Racing",    name: "NASCAR Cup", path: "racing/nascar-premier", kind: "racing", fetchMode: "range" },
   { key: "indycar", sport: "Racing",   name: "IndyCar", path: "racing/irl", kind: "racing", fetchMode: "range" },

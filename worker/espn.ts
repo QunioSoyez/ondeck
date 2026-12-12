@@ -248,6 +248,57 @@ function fightingEvents(lg: League, e: any): SportEvent[] {
   });
 }
 
+// Tennis: one row per tournament (like golf). ESPN's tournament status isn't reliable (it can say
+// "Final" before the final is played), so status comes from the dates, and a tournament only counts
+// as finished early when its singles final has a real winner. Matches live under groupings
+// (Men's Singles, Women's Doubles, ...); only the singles draw is used.
+function tennisEvents(lg: League, e: any, now: number): SportEvent[] {
+  const start: string | undefined = e?.date;
+  if (!start) return [];
+  const end: string | null = e?.endDate ?? null;
+  const groupings: any[] = e?.groupings ?? [];
+  const singles = groupings.find((g) => String(g?.grouping?.slug ?? "").endsWith("singles")) ?? groupings[0];
+  const matches: any[] = [...(singles?.competitions ?? [])]
+    .sort((a, b) => String(a?.date ?? "").localeCompare(String(b?.date ?? "")));
+
+  // Winner only when a player is actually flagged (ESPN has "finished" finals with no winner).
+  const final = matches.find((m) => m?.round?.displayName === "Final" && statusOf(m.status).final);
+  const champ = final?.competitors?.find((c: any) => c?.winner === true);
+  const winner: string | null = champ?.athlete?.displayName ?? champ?.athlete?.shortName ?? null;
+
+  const status: Status =
+    winner || (end && now > Date.parse(end)) ? "post" :
+    now >= Date.parse(start) ? "in" : "pre";
+
+  // While it's on: the round being played, else the next one coming up.
+  const live = matches.find((m) => statusOf(m.status).status === "in");
+  const next = matches.find((m) => statusOf(m.status).status === "pre");
+  const round = (m: any): string | null => m?.round?.displayName ?? null;
+  const detail =
+    status !== "in" ? null :
+    live ? round(live) :
+    next && round(next) ? `Next: ${round(next)}` : null;
+
+  const nets = new Map<string, Network>();
+  for (const m of matches) for (const n of networksOf(m)) if (!nets.has(n.name)) nets.set(n.name, n);
+
+  return [{
+    ...base(lg),
+    id: `${lg.key}-${e.id}`,
+    kind: "tennis",
+    title: e.name ?? e.shortName ?? "",
+    subtitle: null,
+    away: null, home: null, neutral: false,
+    start,
+    end,
+    status,
+    detail,
+    flag: null,
+    result: status === "post" ? prefix("Winner: ", winner) : null,
+    networks: [...nets.values()],
+  }];
+}
+
 function prefix(p: string, v: string | null): string | null {
   return v ? p + v : null;
 }
@@ -265,6 +316,7 @@ export async function fetchLeague(lg: League, now: number, windowHours: number):
         lg.kind === "team" ? teamEvents(lg, e) :
         lg.kind === "golf" ? golfEvents(lg, e) :
         lg.kind === "racing" ? racingEvents(lg, e) :
+        lg.kind === "tennis" ? tennisEvents(lg, e, now) :
         fightingEvents(lg, e);
       for (const ev of list) {
         if (seen.has(ev.id)) continue;
