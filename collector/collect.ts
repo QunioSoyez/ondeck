@@ -1,5 +1,5 @@
 // OnDeck collector: runs every 15 min on QSBOX1 (homelab, outside Cloudflare) via collector/qsbox1/.
-// Fetches every league from ESPN (same code as the Worker), merges with the previous snapshot
+// Fetches every league (ESPN, plus Boxerbook for boxing; same code as the Worker), merges with the previous snapshot
 // so a failing league keeps its last good data, and uploads ONE JSON value to Workers KV.
 // The Worker then just reads that value, which keeps it under the Free plan's 10 ms CPU limit.
 //
@@ -11,12 +11,16 @@
 //   CF_API_TOKEN     Cloudflare API token with "Workers KV Storage: Edit" only
 //   CF_ACCOUNT_ID    Cloudflare account ID
 //   KV_NAMESPACE_ID  the LAST_GOOD namespace id (production id from wrangler.jsonc)
-// With none of them set, it runs as a dry run: fetches and prints a summary, uploads nothing.
+//   BOXERBOOK_API_KEY  optional, Boxerbook free key (100 requests/day; without it 50/day per IP)
+// Boxing (refreshMinutes: 60) is fetched at most hourly; other runs reuse the previous events.
+// With none of the Cloudflare vars set, it runs as a dry run: fetches and prints a summary, uploads nothing.
 //
 // Run: npx tsx collector/collect.ts
-import type { Snapshot, StandingsSnapshot } from "../shared/types";
-import { LEAGUES, WINDOW_HOURS } from "../worker/leagues";
-import { fetchLeague, inWindow } from "../worker/espn";
+import type { Snapshot, SportEvent, StandingsSnapshot } from "../shared/types";
+import { LEAGUES, WINDOW_HOURS, type League } from "../worker/leagues";
+import { inWindow } from "../worker/espn";
+import { fetchEvents } from "../worker/providers";
+import { restatusBoxing } from "../worker/boxerbook";
 import { STANDINGS, fetchStandings } from "../worker/standings";
 
 // Minimal Node globals (the type-check config has no Node types).
@@ -43,6 +47,7 @@ const token = process.env.CF_API_TOKEN;
 const account = process.env.CF_ACCOUNT_ID;
 const namespace = process.env.KV_NAMESPACE_ID;
 const dryRun = !token && !account && !namespace;
+const providerKeys = { boxerbook: process.env.BOXERBOOK_API_KEY || undefined };
 
 function kvUrl(key: string): string {
   return `https://api.cloudflare.com/client/v4/accounts/${account}/storage/kv/namespaces/${namespace}/values/${key}`;
@@ -120,28 +125,51 @@ async function main(): Promise<void> {
 
   const now = Date.now();
   const savedAt = new Date(now).toISOString();
-  const [results, previous] = await Promise.all([
-    Promise.allSettled(LEAGUES.map((lg) => fetchLeague(lg, now, WINDOW_HOURS))),
-    readKv<Snapshot>(SNAPSHOT_KEY),
-  ]);
+  // Previous snapshot first: it decides which refreshMinutes leagues are due this run.
+  const previous = await readKv<Snapshot>(SNAPSHOT_KEY);
+
+  // Leagues with refreshMinutes (Boxing) are only fetched when due; null = reuse last run's events.
+  const due = (lg: League): boolean => {
+    const p = previous?.leagues?.[lg.key];
+    if (!lg.refreshMinutes || !p) return true;
+    return now - Date.parse(p.fetchedAt ?? p.savedAt) >= lg.refreshMinutes * 60_000;
+  };
+  const results = await Promise.allSettled(
+    LEAGUES.map((lg) => (due(lg) ? fetchEvents(lg, now, WINDOW_HOURS, providerKeys) : Promise.resolve(null))),
+  );
+
+  // Boxing's status comes from the clock, so reused events get it re-derived.
+  const restatus = (lg: League, events: SportEvent[]): SportEvent[] =>
+    lg.provider === "boxerbook" ? restatusBoxing(events, now) : events;
 
   const snap: Snapshot = { savedAt, leagues: {} };
   const lines: string[] = [];
   let okCount = 0;
+  let freshCount = 0; // fetched this run (reused leagues don't count toward "ESPN is up")
 
   results.forEach((r, i) => {
     const lg = LEAGUES[i];
+    const prev = previous?.leagues?.[lg.key];
     if (r.status === "fulfilled") {
-      const events = r.value.filter((e) => inWindow(e, now, WINDOW_HOURS + STORE_MARGIN_HOURS));
-      snap.leagues[lg.key] = { savedAt, events };
+      const reused = r.value === null;
+      let events = reused ? restatus(lg, prev!.events) : r.value!;
+      const freshIds = new Set(events.map((e) => e.id));
+      // keepPast: cards that already started but the source no longer lists (Last 24).
+      if (!reused && lg.keepPast && prev) {
+        events = [...events, ...restatus(lg, prev.events.filter((e) => !freshIds.has(e.id) && Date.parse(e.start) <= now))];
+      }
+      events = events.filter((e) => inWindow(e, now, WINDOW_HOURS + STORE_MARGIN_HOURS));
+      const fetchedAt = reused ? (prev!.fetchedAt ?? prev!.savedAt) : savedAt;
+      snap.leagues[lg.key] = lg.refreshMinutes ? { savedAt, fetchedAt, events } : { savedAt, events };
       okCount++;
-      lines.push(`ok      ${lg.name}: ${events.length}`);
+      if (!reused) freshCount++;
+      const kept = reused ? 0 : events.filter((e) => !freshIds.has(e.id)).length;
+      lines.push(`ok      ${lg.name}: ${events.length}${kept ? ` (${kept} kept from last run)` : ""}${reused ? ` (reused, fetched ${fetchedAt})` : ""}`);
       return;
     }
-    const prev = previous?.leagues?.[lg.key];
     const age = prev ? now - Date.parse(prev.savedAt) : Infinity;
     if (prev && age < MAX_CARRY_HOURS * 3_600_000) {
-      snap.leagues[lg.key] = prev;
+      snap.leagues[lg.key] = { ...prev, events: restatus(lg, prev.events) };
       lines.push(`STALE   ${lg.name}: kept data from ${prev.savedAt} (${String(r.reason)})`);
     } else {
       lines.push(`FAILED  ${lg.name}: ${String(r.reason)}`);
@@ -152,7 +180,7 @@ async function main(): Promise<void> {
 
   // Every league failed (ESPN down/blocked): keep the existing KV value and exit non-zero,
   // so run.sh counts it as a failed run (ntfy alert after 2 in a row).
-  if (okCount === 0) throw new Error("All leagues failed; snapshot not updated.");
+  if (freshCount === 0) throw new Error("All leagues failed; snapshot not updated.");
 
   if (dryRun) {
     console.log(`Dry run: ${okCount}/${LEAGUES.length} leagues OK, ${JSON.stringify(snap).length} bytes. Nothing uploaded.`);

@@ -3,3 +3,7 @@
 # KV snapshot (local KV is empty). Never set this in production: live fetching needs
 # more CPU than the Workers Free plan allows.
 LIVE_FETCH=1
+
+# Boxing (Boxerbook) for LIVE_FETCH. Free key from https://boxerbook.com/developers/account
+# (100 requests/day; dev fetches it at most once an hour). Works empty too (50/day per IP).
+BOXERBOOK_API_KEY=

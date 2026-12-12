@@ -1,4 +1,5 @@
-// Which leagues OnDeck shows, in display order, and how to fetch each from ESPN.
+// Which leagues OnDeck shows, in display order, and how to fetch each one.
+// Most come from ESPN (worker/espn.ts); boxing comes from Boxerbook (worker/boxerbook.ts).
 import type { EventKind } from "../shared/types";
 
 // Rolling window: Last 24 = finished in the last N hours, Next 24 = starts in the next N hours.
@@ -17,7 +18,8 @@ export interface League {
   key: string;       // short id, used for last-good storage
   sport: string;
   name: string;      // shown as the league heading
-  path: string;      // ESPN path after /sports/
+  provider?: "espn" | "boxerbook"; // data source, default "espn"
+  path: string;      // ESPN path after /sports/ (unused for other providers)
   kind: EventKind;
   query?: string;    // extra ESPN query params
   college?: boolean; // apply the Top 25 / national TV filter
@@ -26,6 +28,12 @@ export interface League {
   // range   = one request with dates=YYYYMMDD-YYYYMMDD (works for racing / MMA)
   // current = ESPN's default board (golf: shows the current/next tournament)
   fetchMode: "perDay" | "range" | "current";
+  // Collector only. Fetch at most every N minutes; in between, reuse the previous snapshot's
+  // events (Boxerbook's free key allows 100 requests/day, the collector runs 96 times/day).
+  refreshMinutes?: number;
+  // Collector only. Keep events from the previous snapshot that the source no longer lists
+  // (Boxerbook's schedule starts at today, so last night's cards would vanish from Last 24).
+  keepPast?: boolean;
 }
 
 export const LEAGUES: League[] = [
@@ -52,4 +60,6 @@ export const LEAGUES: League[] = [
   { key: "ufc",   sport: "Fighting",   name: "UFC",   path: "mma/ufc", kind: "fighting", fetchMode: "range" },
   { key: "pfl",   sport: "Fighting",   name: "PFL",   path: "mma/pfl", kind: "fighting", fetchMode: "range" },
   { key: "bellator", sport: "Fighting", name: "Bellator", path: "mma/bellator", kind: "fighting", fetchMode: "range" },
+  // Boxing isn't in ESPN's API. Boxerbook's 30-day schedule; cards with a US-watchable broadcaster only.
+  { key: "boxing", sport: "Fighting", name: "Boxing", provider: "boxerbook", path: "", kind: "fighting", fetchMode: "current", refreshMinutes: 60, keepPast: true },
 ];

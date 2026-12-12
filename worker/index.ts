@@ -7,12 +7,15 @@
 // /api/standings reads the "standings" key the same collector refreshes about every 3 h.
 //
 // Local dev: set LIVE_FETCH=1 in .dev.vars (gitignored, see .dev.vars.example) to fetch
-// ESPN live instead, so `npm run dev` works without a snapshot in local KV.
+// ESPN live instead, so `npm run dev` works without a snapshot in local KV. Boxing (Boxerbook)
+// also needs BOXERBOOK_API_KEY in .dev.vars.
 import type {
   EventsResponse, LeagueStandings, Snapshot, SportEvent, StandingsResponse, StandingsSnapshot,
 } from "../shared/types";
 import { LEAGUES, WINDOW_HOURS } from "./leagues";
-import { fetchLeague, inWindow } from "./espn";
+import { inWindow } from "./espn";
+import { fetchEvents } from "./providers";
+import { restatusBoxing } from "./boxerbook";
 import { STANDINGS, fetchStandings } from "./standings";
 
 const CACHE_SECONDS = 60;          // how long one response is reused (memory + edge cache)
@@ -23,7 +26,7 @@ const STANDINGS_KEY = "standings";       // must match collector/collect.ts
 const STANDINGS_CACHE_SECONDS = 300;     // standings change every ~3 h, so cache longer
 const STANDINGS_STALE_HOURS = 12;        // a league older than this is flagged "older data"
 
-type WorkerEnv = Env & { LIVE_FETCH?: string };
+type WorkerEnv = Env & { LIVE_FETCH?: string; BOXERBOOK_API_KEY?: string };
 
 // Per-isolate memory cache. Helps on workers.dev, where the Cache API does nothing.
 let memo: { at: number; body: string } | null = null;
@@ -60,10 +63,24 @@ async function fromSnapshot(env: WorkerEnv): Promise<EventsResponse> {
   return finish(now, snap?.savedAt ?? new Date(now).toISOString(), used, stale, failed);
 }
 
-// Local dev path: fetch ESPN live (needs more CPU than the Free plan allows; dev only).
-async function live(): Promise<EventsResponse> {
+// Local dev only: leagues with refreshMinutes (Boxing: 100 requests/day) are fetched at most
+// that often, so leaving the dev page open doesn't use up the daily quota.
+const liveMemo = new Map<string, { at: number; events: SportEvent[] }>();
+
+async function liveLeague(lg: (typeof LEAGUES)[number], now: number, env: WorkerEnv): Promise<SportEvent[]> {
+  const prev = liveMemo.get(lg.key);
+  if (lg.refreshMinutes && prev && now - prev.at < lg.refreshMinutes * 60_000) {
+    return lg.provider === "boxerbook" ? restatusBoxing(prev.events, now) : prev.events;
+  }
+  const events = await fetchEvents(lg, now, WINDOW_HOURS, { boxerbook: env.BOXERBOOK_API_KEY });
+  if (lg.refreshMinutes) liveMemo.set(lg.key, { at: now, events });
+  return events;
+}
+
+// Local dev path: fetch every provider live (needs more CPU than the Free plan allows; dev only).
+async function live(env: WorkerEnv): Promise<EventsResponse> {
   const now = Date.now();
-  const results = await Promise.allSettled(LEAGUES.map((lg) => fetchLeague(lg, now, WINDOW_HOURS)));
+  const results = await Promise.allSettled(LEAGUES.map((lg) => liveLeague(lg, now, env)));
   const used: SportEvent[] = [];
   const failed: string[] = [];
   results.forEach((r, i) => {
@@ -151,7 +168,7 @@ async function handleEvents(request: Request, env: WorkerEnv, ctx: ExecutionCont
   const hit = await cache.match(key);
   if (hit) return hit;
 
-  const data = env.LIVE_FETCH === "1" ? await live() : await fromSnapshot(env);
+  const data = env.LIVE_FETCH === "1" ? await live(env) : await fromSnapshot(env);
   const body = JSON.stringify(data);
   memo = { at: Date.now(), body };
   const res = jsonResponse(body);

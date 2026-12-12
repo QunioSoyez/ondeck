@@ -48,12 +48,16 @@ export interface EventsResponse {
   failed: string[];  // leagues with no data at all
 }
 
-// What the GitHub Actions collector stores in KV (key "snapshot") and the Worker reads back.
+// What the QSBOX1 collector stores in KV (key "snapshot") and the Worker reads back.
 // Each league keeps the time it was last fetched successfully, so a league that failed on the
 // latest run can be carried over from an earlier run and shown as "older data".
 export interface Snapshot {
   savedAt: string; // when the collector last ran
-  leagues: Record<string, { savedAt: string; events: SportEvent[] }>;
+  leagues: Record<string, {
+    savedAt: string;    // last run this league's data was good (= snapshot savedAt when fresh)
+    fetchedAt?: string; // when the source was last actually called (leagues with refreshMinutes)
+    events: SportEvent[];
+  }>;
 }
 
 // ---------- standings (the /standings/ page) ----------

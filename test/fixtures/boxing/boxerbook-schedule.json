@@ -1,0 +1,436 @@
+{
+ "when": "weekend",
+ "from": "2026-12-12",
+ "to": "2026-12-13",
+ "country": null,
+ "division": null,
+ "truncated": false,
+ "events": [
+  {
+   "id": 21109,
+   "date": "2026-12-12",
+   "venue": null,
+   "city": "Cape Town",
+   "country": "ZA",
+   "promoter": null,
+   "broadcasts": [],
+   "url": "https://boxerbook.com/events/21109/2026-12-12-cape-town",
+   "bouts": [
+    {
+     "id": 204401,
+     "date": "2026-12-12",
+     "status": "scheduled",
+     "a": {
+      "name": "Mxolisi Zuma",
+      "record": null
+     },
+     "b": {
+      "name": "Prince Nocele",
+      "record": null
+     },
+     "display": [
+      "a",
+      "b"
+     ],
+     "division": "sban",
+     "scheduled_rounds": null,
+     "title_text": "WBF World Super Bantamweight Title (Vacant)",
+     "url": "https://boxerbook.com/bouts/204401/mxolisi-zuma-vs-prince-nocele"
+    }
+   ]
+  },
+  {
+   "id": 11885,
+   "date": "2026-12-12",
+   "start_utc": "2026-12-12T17:00Z",
+   "venue": "Salle des Étoiles",
+   "city": "Monte Carlo",
+   "country": "MC",
+   "promoter": "Matchroom Boxing",
+   "broadcasts": [
+    {
+     "platform": "DAZN",
+     "region": "JP",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    }
+   ],
+   "url": "https://boxerbook.com/events/11885/2026-12-12-monte-carlo",
+   "bouts": [
+    {
+     "id": 209783,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-12T17:00Z",
+     "status": "scheduled",
+     "a": {
+      "id": 36716,
+      "name": "Mateus Munhoz Da Penha",
+      "slug": "mateus-munhoz-da-penha-b36716",
+      "record": "0-2-0"
+     },
+     "b": {
+      "id": 4084,
+      "name": "Leo Atang",
+      "slug": "leo-atang-q135676697",
+      "record": "9-0-0",
+      "country": "GB"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "hea",
+     "scheduled_rounds": 6,
+     "title_text": null,
+     "url": "https://boxerbook.com/bouts/209783/mateus-munhoz-da-penha-vs-leo-atang"
+    }
+   ]
+  },
+  {
+   "id": 11874,
+   "date": "2026-12-12",
+   "start_utc": "2026-12-12T22:00Z",
+   "venue": "UMMC Arena",
+   "city": "Yekaterinburg",
+   "country": "RU",
+   "promoter": "Matchroom Boxing",
+   "broadcasts": [
+    {
+     "platform": "DAZN",
+     "region": "worldwide",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "US",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "UK",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "IE",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "CA",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    }
+   ],
+   "url": "https://boxerbook.com/events/11874/2026-12-12-yekaterinburg",
+   "bouts": [
+    {
+     "id": 192177,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-12T22:00Z",
+     "status": "scheduled",
+     "a": {
+      "id": 6568,
+      "name": "Callum Smith",
+      "slug": "callum-smith-q16233579",
+      "record": "32-2-0",
+      "country": "GB"
+     },
+     "b": {
+      "id": 7313,
+      "name": "Dmitry Bivol",
+      "slug": "dmitry-bivol-q18236558",
+      "record": "25-1-0",
+      "country": "KG"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "lhea",
+     "scheduled_rounds": 12,
+     "title_text": "WBA, IBF and WBO light heavyweight titles",
+     "url": "https://boxerbook.com/bouts/192177/callum-smith-vs-dmitry-bivol"
+    },
+    {
+     "id": 209605,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-12T22:00Z",
+     "status": "scheduled",
+     "a": {
+      "id": 19347,
+      "name": "Sharabutdin Ataev",
+      "slug": "sharabutdin-ataev-q97182532",
+      "record": "8-0-0",
+      "country": "RU"
+     },
+     "b": {
+      "id": 9023,
+      "name": "Albert Ramírez",
+      "slug": "albert-ramirez-q23639362",
+      "record": "23-0-0",
+      "country": "VE"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "lhea",
+     "scheduled_rounds": 12,
+     "title_text": "WBA (Regular) light heavyweight title",
+     "url": "https://boxerbook.com/bouts/209605/sharabutdin-ataev-vs-albert-ramirez"
+    }
+   ]
+  },
+  {
+   "id": 12897,
+   "date": "2026-12-12",
+   "start_utc": "2026-12-13T00:30Z",
+   "venue": "Cbus Super Stadium",
+   "city": "Gold Coast",
+   "country": "AU",
+   "promoter": null,
+   "broadcasts": [
+    {
+     "platform": "DAZN",
+     "region": "worldwide",
+     "url": "https://boxerbook.com/go/dazn?s=ai",
+     "partner": true
+    },
+    {
+     "platform": "Kayo Sports",
+     "region": "AU",
+     "url": "https://kayosports.com.au/"
+    },
+    {
+     "platform": "Main Event",
+     "region": "AU",
+     "url": null
+    },
+    {
+     "platform": "DAZN",
+     "region": "MX",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-MX%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "US-es",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-US%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "US",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-US%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "CA",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-CA%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "ES",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fes-ES%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "UK",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-GB%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "IE",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-IE%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "NZ",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fen-NZ%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "DE",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fde-DE%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "IT",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fit-IT%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "FR",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Ffr-FR%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "JP",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fja-JP%2Fschedule&s=ai",
+     "partner": true
+    },
+    {
+     "platform": "DAZN",
+     "region": "BR",
+     "url": "https://boxerbook.com/go/dazn?u=https%3A%2F%2Fwww.dazn.com%2Fpt-BR%2Fschedule&s=ai",
+     "partner": true
+    }
+   ],
+   "url": "https://boxerbook.com/events/12897/2026-12-12-gold-coast",
+   "bouts": [
+    {
+     "id": 194121,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-13T00:30Z",
+     "status": "scheduled",
+     "a": {
+      "id": 11758,
+      "name": "Tim Tszyu",
+      "slug": "tim-tszyu-q42561952",
+      "record": "28-3-0",
+      "country": "AU"
+     },
+     "b": {
+      "id": 17655,
+      "name": "Erislandy Lara",
+      "slug": "erislandy-lara-q725502",
+      "record": "32-3-3",
+      "country": "CU"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "mid",
+     "scheduled_rounds": 12,
+     "title_text": "WBA middleweight title",
+     "main_event": true,
+     "url": "https://boxerbook.com/bouts/194121/tim-tszyu-vs-erislandy-lara"
+    },
+    {
+     "id": 194122,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-13T00:30Z",
+     "status": "scheduled",
+     "a": {
+      "name": "Jermell Charlo",
+      "record": null
+     },
+     "b": {
+      "id": 24405,
+      "name": "Brock Jarvis",
+      "slug": "brock-jarvis-b24405",
+      "record": "1-3-0"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "other",
+     "scheduled_rounds": 10,
+     "title_text": null,
+     "url": "https://boxerbook.com/bouts/194122/jermell-charlo-vs-brock-jarvis"
+    }
+   ]
+  },
+  {
+   "id": 21050,
+   "date": "2026-12-12",
+   "start_utc": "2026-12-13T00:30Z",
+   "venue": "Osceola Heritage Park",
+   "city": "Kissimmee",
+   "country": "US",
+   "promoter": null,
+   "broadcasts": [
+    {
+     "platform": "YouTube",
+     "region": "worldwide",
+     "url": "https://www.youtube.com/watch?v=aQWlkws4qbc",
+     "included": true
+    },
+    {
+     "platform": "ProBox TV",
+     "region": "US",
+     "url": null
+    }
+   ],
+   "url": "https://boxerbook.com/events/21050/2026-12-12-kissimmee",
+   "bouts": [
+    {
+     "id": 204195,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-13T00:30Z",
+     "status": "scheduled",
+     "a": {
+      "name": "Angel Daniel Garcia",
+      "record": null
+     },
+     "b": {
+      "id": 731,
+      "name": "Luis Lopez-Vargas",
+      "slug": "luis-lopez-vargas-q110628587",
+      "record": "47-5-1",
+      "country": "MX"
+     },
+     "display": [
+      "b",
+      "a"
+     ],
+     "division": "sfea",
+     "scheduled_rounds": 10,
+     "title_text": null,
+     "main_event": true,
+     "url": "https://boxerbook.com/bouts/204195/angel-daniel-garcia-vs-luis-lopez-vargas"
+    },
+    {
+     "id": 204196,
+     "date": "2026-12-12",
+     "start_utc": "2026-12-13T00:30Z",
+     "status": "scheduled",
+     "a": {
+      "id": 21469,
+      "name": "Dominic Valle",
+      "slug": "dominic-valle-b21469",
+      "record": "13-0-0"
+     },
+     "b": {
+      "id": 26634,
+      "name": "Frency Fortunato Saya",
+      "slug": "frency-fortunato-saya-b26634",
+      "record": "2-4-0"
+     },
+     "display": [
+      "a",
+      "b"
+     ],
+     "division": "sfea",
+     "scheduled_rounds": 10,
+     "title_text": null,
+     "url": "https://boxerbook.com/bouts/204196/dominic-valle-vs-frency-fortunato-saya"
+    }
+   ]
+  }
+ ],
+ "url": "https://boxerbook.com/schedule",
+ "attribution": {
+  "source": "Boxerbook",
+  "license": "Boxerbook data terms",
+  "terms": "https://boxerbook.com/terms#data",
+  "url": "https://boxerbook.com/schedule"
+ },
+ "as_of": "2026-12-12T23:11:21Z"
+}
