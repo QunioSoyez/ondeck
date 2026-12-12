@@ -192,7 +192,8 @@ function racingEvents(lg: League, e: any): SportEvent[] {
       id: `${lg.key}-${e.id}-${comp.id}`,
       kind: "racing",
       title: e.name ?? e.shortName ?? "",
-      subtitle: SESSION_LABELS[abbr] ?? comp?.type?.text ?? abbr ?? null,
+      // NASCAR / IndyCar list only the race, with a blank session name.
+      subtitle: SESSION_LABELS[abbr] ?? (comp?.type?.text || abbr || "Race"),
       away: null, home: null, neutral: false,
       start: comp.date,
       end: null,
